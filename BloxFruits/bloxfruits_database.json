@@ -702,42 +702,6 @@
     }
   },
   {
-    "id": "doghouse",
-    "name": "Doghouse",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/doghouse.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
-    "id": "vibe",
-    "name": "Vibe",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/vibe.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
     "id": "chromatic_eclipse",
     "name": "Chromatic-eclipse",
     "category": "Fruits",
@@ -774,6 +738,24 @@
     }
   },
   {
+    "id": "doghouse",
+    "name": "Doghouse",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/doghouse.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
     "id": "galaxy_kitsune",
     "name": "Galaxy-kitsune",
     "category": "Fruits",
@@ -796,6 +778,24 @@
     "name": "Permanent-dragon-token",
     "category": "Fruits",
     "localPath": "BloxFruits/images/permanent_dragon_token.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "vibe",
+    "name": "Vibe",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/vibe.webp",
     "variants": {
       "regular": {
         "value": "N/A",
