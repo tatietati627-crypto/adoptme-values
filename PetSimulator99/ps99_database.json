@@ -27166,5 +27166,189 @@
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Wax_Narwhal.png"
+  },
+  {
+    "id": "Huge Glitched Dominus",
+    "name": "Huge Glitched Dominus",
+    "displayName": "Huge Glitched Dominus",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Glitched_Dominus.png"
+  },
+  {
+    "id": "Gargantuan Party Agony",
+    "name": "Gargantuan Party Agony",
+    "displayName": "Gargantuan Party Agony",
+    "category": "gargantuan",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Party_Agony.png"
+  },
+  {
+    "id": "Huge Haxolotl",
+    "name": "Huge Haxolotl",
+    "displayName": "Huge Haxolotl",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Haxolotl.png"
+  },
+  {
+    "id": "Huge Glitched Immortuus",
+    "name": "Huge Glitched Immortuus",
+    "displayName": "Huge Glitched Immortuus",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Glitched_Immortuus.png"
+  },
+  {
+    "id": "Huge Puffy Hippo",
+    "name": "Huge Puffy Hippo",
+    "displayName": "Huge Puffy Hippo",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Puffy_Hippo.png"
+  },
+  {
+    "id": "Huge Blue Fluffy",
+    "name": "Huge Blue Fluffy",
+    "displayName": "Huge Blue Fluffy",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Blue_Fluffy.png"
+  },
+  {
+    "id": "Huge Party Cow",
+    "name": "Huge Party Cow",
+    "displayName": "Huge Party Cow",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Party_Cow.png"
+  },
+  {
+    "id": "Huge Puffy Piggy",
+    "name": "Huge Puffy Piggy",
+    "displayName": "Huge Puffy Piggy",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Puffy_Piggy.png"
+  },
+  {
+    "id": "Huge Dumpling Axolotl",
+    "name": "Huge Dumpling Axolotl",
+    "displayName": "Huge Dumpling Axolotl",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Dumpling_Axolotl.png"
+  },
+  {
+    "id": "Huge Dumpling Fox",
+    "name": "Huge Dumpling Fox",
+    "displayName": "Huge Dumpling Fox",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Dumpling_Fox.png"
+  },
+  {
+    "id": "Titanic Smoosher Puppy",
+    "name": "Titanic Smoosher Puppy",
+    "displayName": "Titanic Smoosher Puppy",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Smoosher_Puppy.png"
+  },
+  {
+    "id": "Titanic 404 Demon",
+    "name": "Titanic 404 Demon",
+    "displayName": "Titanic 404 Demon",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_404_Demon.png"
+  },
+  {
+    "id": "Titanic Party Crocodile",
+    "name": "Titanic Party Crocodile",
+    "displayName": "Titanic Party Crocodile",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Party_Crocodile.png"
+  },
+  {
+    "id": "Titanic Swirl Frog",
+    "name": "Titanic Swirl Frog",
+    "displayName": "Titanic Swirl Frog",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Swirl_Frog.png"
+  },
+  {
+    "id": "Titanic Swirl Red Panda",
+    "name": "Titanic Swirl Red Panda",
+    "displayName": "Titanic Swirl Red Panda",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Swirl_Red_Panda.png"
+  },
+  {
+    "id": "Dumpling Axolotl",
+    "name": "Dumpling Axolotl",
+    "displayName": "Dumpling Axolotl",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Dumpling_Axolotl.png"
+  },
+  {
+    "id": "Dumpling Fox",
+    "name": "Dumpling Fox",
+    "displayName": "Dumpling Fox",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Dumpling_Fox.png"
+  },
+  {
+    "id": "Swirl Frog",
+    "name": "Swirl Frog",
+    "displayName": "Swirl Frog",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Swirl_Frog.png"
+  },
+  {
+    "id": "Smoosher Puppy",
+    "name": "Smoosher Puppy",
+    "displayName": "Smoosher Puppy",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Smoosher_Puppy.png"
+  },
+  {
+    "id": "Puffy Piggy",
+    "name": "Puffy Piggy",
+    "displayName": "Puffy Piggy",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Puffy_Piggy.png"
+  },
+  {
+    "id": "Swirl Red Panda",
+    "name": "Swirl Red Panda",
+    "displayName": "Swirl Red Panda",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Swirl_Red_Panda.png"
+  },
+  {
+    "id": "Dumpling Owl",
+    "name": "Dumpling Owl",
+    "displayName": "Dumpling Owl",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Dumpling_Owl.png"
+  },
+  {
+    "id": "Puffy Hippo",
+    "name": "Puffy Hippo",
+    "displayName": "Puffy Hippo",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Puffy_Hippo.png"
   }
 ]
