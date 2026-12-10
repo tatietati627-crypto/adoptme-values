@@ -20672,20 +20672,20 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Clover_Owl.png"
   },
   {
-    "id": "Leafy Yeti",
-    "name": "Leafy Yeti",
-    "displayName": "Leafy Yeti",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Leafy_Yeti.png"
-  },
-  {
     "id": "Special Ops Ram",
     "name": "Special Ops Ram",
     "displayName": "Special Ops Ram",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Special_Ops_Ram.png"
+  },
+  {
+    "id": "Leafy Yeti",
+    "name": "Leafy Yeti",
+    "displayName": "Leafy Yeti",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Leafy_Yeti.png"
   },
   {
     "id": "Dawn Phoenix",
@@ -20704,20 +20704,20 @@
     "localPath": "PetSimulator99/images/exotics/Special_Ops_Dog.png"
   },
   {
-    "id": "Spring Onion",
-    "name": "Spring Onion",
-    "displayName": "Spring Onion",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Spring_Onion.png"
-  },
-  {
     "id": "Withered Agony",
     "name": "Withered Agony",
     "displayName": "Withered Agony",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Withered_Agony.png"
+  },
+  {
+    "id": "Spring Onion",
+    "name": "Spring Onion",
+    "displayName": "Spring Onion",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Spring_Onion.png"
   },
   {
     "id": "Special Ops Skunk",
@@ -20856,12 +20856,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Leprechaun_Fox.png"
   },
   {
-    "id": "Huge Spring Onion",
-    "name": "Huge Spring Onion",
-    "displayName": "Huge Spring Onion",
+    "id": "Huge Lucki Golem",
+    "name": "Huge Lucki Golem",
+    "displayName": "Huge Lucki Golem",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Spring_Onion.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Lucki_Golem.png"
   },
   {
     "id": "Huge Butterfly Pony",
@@ -20872,12 +20872,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Butterfly_Pony.png"
   },
   {
-    "id": "Huge Lucki Golem",
-    "name": "Huge Lucki Golem",
-    "displayName": "Huge Lucki Golem",
+    "id": "Huge Spring Onion",
+    "name": "Huge Spring Onion",
+    "displayName": "Huge Spring Onion",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Lucki_Golem.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Spring_Onion.png"
   },
   {
     "id": "Huge Lucki Wolf",
@@ -20952,20 +20952,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_Spring_Dino.png"
   },
   {
-    "id": "Huge Lucki Hydra",
-    "name": "Huge Lucki Hydra",
-    "displayName": "Huge Lucki Hydra",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Lucki_Hydra.png"
-  },
-  {
     "id": "Huge Bunny Cat",
     "name": "Huge Bunny Cat",
     "displayName": "Huge Bunny Cat",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Bunny_Cat.png"
+  },
+  {
+    "id": "Huge Lucki Hydra",
+    "name": "Huge Lucki Hydra",
+    "displayName": "Huge Lucki Hydra",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Lucki_Hydra.png"
   },
   {
     "id": "Huge Galaxy Fox",
@@ -20984,20 +20984,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_Diamond_Chick.png"
   },
   {
-    "id": "Huge Abstract Agony",
-    "name": "Huge Abstract Agony",
-    "displayName": "Huge Abstract Agony",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Abstract_Agony.png"
-  },
-  {
     "id": "Huge Quartz Fox",
     "name": "Huge Quartz Fox",
     "displayName": "Huge Quartz Fox",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Quartz_Fox.png"
+  },
+  {
+    "id": "Huge Abstract Agony",
+    "name": "Huge Abstract Agony",
+    "displayName": "Huge Abstract Agony",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Abstract_Agony.png"
   },
   {
     "id": "Huge Keyboard Cat",
@@ -21024,6 +21024,14 @@
     "localPath": "PetSimulator99/images/huge/Huge_Bandana_Shiba.png"
   },
   {
+    "id": "Huge Mushroom Snail",
+    "name": "Huge Mushroom Snail",
+    "displayName": "Huge Mushroom Snail",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Mushroom_Snail.png"
+  },
+  {
     "id": "Huge Dawn Phoenix",
     "name": "Huge Dawn Phoenix",
     "displayName": "Huge Dawn Phoenix",
@@ -21038,14 +21046,6 @@
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Spring_Dragon.png"
-  },
-  {
-    "id": "Huge Mushroom Snail",
-    "name": "Huge Mushroom Snail",
-    "displayName": "Huge Mushroom Snail",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Mushroom_Snail.png"
   },
   {
     "id": "Titanic Irish Wolfhound",
@@ -21112,20 +21112,20 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Withered_Agony.png"
   },
   {
-    "id": "Titanic Diamond Monkey",
-    "name": "Titanic Diamond Monkey",
-    "displayName": "Titanic Diamond Monkey",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Diamond_Monkey.png"
-  },
-  {
     "id": "Titanic Mucki",
     "name": "Titanic Mucki",
     "displayName": "Titanic Mucki",
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Mucki.png"
+  },
+  {
+    "id": "Titanic Diamond Monkey",
+    "name": "Titanic Diamond Monkey",
+    "displayName": "Titanic Diamond Monkey",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Diamond_Monkey.png"
   },
   {
     "id": "Gargantuan Bloom Dominus",
@@ -21144,20 +21144,20 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Butterfly_Pony.png"
   },
   {
-    "id": "Titanic Garden Goblin",
-    "name": "Titanic Garden Goblin",
-    "displayName": "Titanic Garden Goblin",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Garden_Goblin.png"
-  },
-  {
     "id": "Titanic Party Tiger",
     "name": "Titanic Party Tiger",
     "displayName": "Titanic Party Tiger",
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Party_Tiger.png"
+  },
+  {
+    "id": "Titanic Garden Goblin",
+    "name": "Titanic Garden Goblin",
+    "displayName": "Titanic Garden Goblin",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Garden_Goblin.png"
   },
   {
     "id": "Titanic Starry Owl",
@@ -21176,20 +21176,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_Crowned_Dog.png"
   },
   {
-    "id": "Huge Crowned Dragon",
-    "name": "Huge Crowned Dragon",
-    "displayName": "Huge Crowned Dragon",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Crowned_Dragon.png"
-  },
-  {
     "id": "Huge Lamb Wolf",
     "name": "Huge Lamb Wolf",
     "displayName": "Huge Lamb Wolf",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Lamb_Wolf.png"
+  },
+  {
+    "id": "Huge Crowned Dragon",
+    "name": "Huge Crowned Dragon",
+    "displayName": "Huge Crowned Dragon",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Crowned_Dragon.png"
   },
   {
     "id": "Huge Bloom Dominus",
@@ -21200,20 +21200,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_Bloom_Dominus.png"
   },
   {
-    "id": "Huge Crowned Penguin",
-    "name": "Huge Crowned Penguin",
-    "displayName": "Huge Crowned Penguin",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Crowned_Penguin.png"
-  },
-  {
     "id": "Huge Starry Owl",
     "name": "Huge Starry Owl",
     "displayName": "Huge Starry Owl",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Starry_Owl.png"
+  },
+  {
+    "id": "Huge Crowned Penguin",
+    "name": "Huge Crowned Penguin",
+    "displayName": "Huge Crowned Penguin",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Crowned_Penguin.png"
   },
   {
     "id": "Huge Spring Kitten",
@@ -21240,14 +21240,6 @@
     "localPath": "PetSimulator99/images/huge/Huge_Party_Squirrel.png"
   },
   {
-    "id": "Huge Tree Frog",
-    "name": "Huge Tree Frog",
-    "displayName": "Huge Tree Frog",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Tree_Frog.png"
-  },
-  {
     "id": "Huge Spring Elephant",
     "name": "Huge Spring Elephant",
     "displayName": "Huge Spring Elephant",
@@ -21264,28 +21256,36 @@
     "localPath": "PetSimulator99/images/huge/Huge_Garden_Goblin.png"
   },
   {
+    "id": "Huge Tree Frog",
+    "name": "Huge Tree Frog",
+    "displayName": "Huge Tree Frog",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Tree_Frog.png"
+  },
+  {
+    "id": "Huge Vibrant Whale",
+    "name": "Huge Vibrant Whale",
+    "displayName": "Huge Vibrant Whale",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Vibrant_Whale.png"
+  },
+  {
+    "id": "Huge Evolved Pixel Griffin",
+    "name": "Huge Evolved Pixel Griffin",
+    "displayName": "Huge Evolved Pixel Griffin",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Evolved_Pixel_Griffin.png"
+  },
+  {
     "id": "Huge Evolved Rogue Squid",
     "name": "Huge Evolved Rogue Squid",
     "displayName": "Huge Evolved Rogue Squid",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Evolved_Rogue_Squid.png"
-  },
-  {
-    "id": "Huge Ghost Axolotl",
-    "name": "Huge Ghost Axolotl",
-    "displayName": "Huge Ghost Axolotl",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Ghost_Axolotl.png"
-  },
-  {
-    "id": "Huge Evolved Starry Eye Bunny",
-    "name": "Huge Evolved Starry Eye Bunny",
-    "displayName": "Huge Evolved Starry Eye Bunny",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Evolved_Starry_Eye_Bunny.png"
   },
   {
     "id": "Huge Prison Cow",
@@ -21304,20 +21304,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Brain.png"
   },
   {
-    "id": "Huge Evolved Pixel Griffin",
-    "name": "Huge Evolved Pixel Griffin",
-    "displayName": "Huge Evolved Pixel Griffin",
+    "id": "Huge Wireframe Cat",
+    "name": "Huge Wireframe Cat",
+    "displayName": "Huge Wireframe Cat",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Evolved_Pixel_Griffin.png"
-  },
-  {
-    "id": "Huge Robot",
-    "name": "Huge Robot",
-    "displayName": "Huge Robot",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Robot.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Wireframe_Cat.png"
   },
   {
     "id": "Huge Evolved Frankenpup Dog",
@@ -21328,20 +21320,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_Evolved_Frankenpup_Dog.png"
   },
   {
-    "id": "Huge Wireframe Cat",
-    "name": "Huge Wireframe Cat",
-    "displayName": "Huge Wireframe Cat",
+    "id": "Huge Ghost Axolotl",
+    "name": "Huge Ghost Axolotl",
+    "displayName": "Huge Ghost Axolotl",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Wireframe_Cat.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Ghost_Axolotl.png"
   },
   {
-    "id": "Huge Vibrant Whale",
-    "name": "Huge Vibrant Whale",
-    "displayName": "Huge Vibrant Whale",
+    "id": "Huge Robot",
+    "name": "Huge Robot",
+    "displayName": "Huge Robot",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Vibrant_Whale.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Robot.png"
   },
   {
     "id": "Huge Carnival Panda",
@@ -21350,6 +21342,22 @@
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Carnival_Panda.png"
+  },
+  {
+    "id": "Huge Evolved Starry Eye Bunny",
+    "name": "Huge Evolved Starry Eye Bunny",
+    "displayName": "Huge Evolved Starry Eye Bunny",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Evolved_Starry_Eye_Bunny.png"
+  },
+  {
+    "id": "Huge Fragmented Pterodactyl",
+    "name": "Huge Fragmented Pterodactyl",
+    "displayName": "Huge Fragmented Pterodactyl",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Fragmented_Pterodactyl.png"
   },
   {
     "id": "Huge Luxe Axolotl",
@@ -21366,14 +21374,6 @@
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Quantum_Griffin.png"
-  },
-  {
-    "id": "Huge Fragmented Pterodactyl",
-    "name": "Huge Fragmented Pterodactyl",
-    "displayName": "Huge Fragmented Pterodactyl",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Fragmented_Pterodactyl.png"
   },
   {
     "id": "Huge Evolved Stingray",
@@ -21472,52 +21472,12 @@
     "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Wicked_Kirin.png"
   },
   {
-    "id": "Huge Totem Cub",
-    "name": "Huge Totem Cub",
-    "displayName": "Huge Totem Cub",
+    "id": "Huge Ancestor Eagle",
+    "name": "Huge Ancestor Eagle",
+    "displayName": "Huge Ancestor Eagle",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Totem_Cub.png"
-  },
-  {
-    "id": "Huge Wisp Griffin",
-    "name": "Huge Wisp Griffin",
-    "displayName": "Huge Wisp Griffin",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Wisp_Griffin.png"
-  },
-  {
-    "id": "Huge Platypus",
-    "name": "Huge Platypus",
-    "displayName": "Huge Platypus",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Platypus.png"
-  },
-  {
-    "id": "Huge Werewolf",
-    "name": "Huge Werewolf",
-    "displayName": "Huge Werewolf",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Werewolf.png"
-  },
-  {
-    "id": "Huge Midnight Axolotl",
-    "name": "Huge Midnight Axolotl",
-    "displayName": "Huge Midnight Axolotl",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Midnight_Axolotl.png"
-  },
-  {
-    "id": "Huge Goldfish",
-    "name": "Huge Goldfish",
-    "displayName": "Huge Goldfish",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Goldfish.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Ancestor_Eagle.png"
   },
   {
     "id": "Huge Ducky Magician",
@@ -21528,12 +21488,52 @@
     "localPath": "PetSimulator99/images/huge/Huge_Ducky_Magician.png"
   },
   {
-    "id": "Huge Ancestor Eagle",
-    "name": "Huge Ancestor Eagle",
-    "displayName": "Huge Ancestor Eagle",
+    "id": "Huge Goldfish",
+    "name": "Huge Goldfish",
+    "displayName": "Huge Goldfish",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Ancestor_Eagle.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Goldfish.png"
+  },
+  {
+    "id": "Huge Platypus",
+    "name": "Huge Platypus",
+    "displayName": "Huge Platypus",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Platypus.png"
+  },
+  {
+    "id": "Huge Midnight Axolotl",
+    "name": "Huge Midnight Axolotl",
+    "displayName": "Huge Midnight Axolotl",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Midnight_Axolotl.png"
+  },
+  {
+    "id": "Huge Werewolf",
+    "name": "Huge Werewolf",
+    "displayName": "Huge Werewolf",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Werewolf.png"
+  },
+  {
+    "id": "Huge Wisp Griffin",
+    "name": "Huge Wisp Griffin",
+    "displayName": "Huge Wisp Griffin",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Wisp_Griffin.png"
+  },
+  {
+    "id": "Huge Totem Cub",
+    "name": "Huge Totem Cub",
+    "displayName": "Huge Totem Cub",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Totem_Cub.png"
   },
   {
     "id": "Huge Dino",
@@ -21552,14 +21552,6 @@
     "localPath": "PetSimulator99/images/huge/Huge_Mushroom_Pixie.png"
   },
   {
-    "id": "Huge Ruinous Angelus",
-    "name": "Huge Ruinous Angelus",
-    "displayName": "Huge Ruinous Angelus",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Ruinous_Angelus.png"
-  },
-  {
     "id": "Huge Penguin",
     "name": "Huge Penguin",
     "displayName": "Huge Penguin",
@@ -21568,12 +21560,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Penguin.png"
   },
   {
-    "id": "Huge Lunar Deer",
-    "name": "Huge Lunar Deer",
-    "displayName": "Huge Lunar Deer",
+    "id": "Huge Ruinous Angelus",
+    "name": "Huge Ruinous Angelus",
+    "displayName": "Huge Ruinous Angelus",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Lunar_Deer.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Ruinous_Angelus.png"
   },
   {
     "id": "Huge Palace Pooka",
@@ -21590,6 +21582,14 @@
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Signature_BIG_Maskot.png"
+  },
+  {
+    "id": "Huge Lunar Deer",
+    "name": "Huge Lunar Deer",
+    "displayName": "Huge Lunar Deer",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Lunar_Deer.png"
   },
   {
     "id": "Huge Alien",
@@ -21616,22 +21616,6 @@
     "localPath": "PetSimulator99/images/huge/Huge_Knight_Golem.png"
   },
   {
-    "id": "Titanic Werewolf",
-    "name": "Titanic Werewolf",
-    "displayName": "Titanic Werewolf",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Werewolf.png"
-  },
-  {
-    "id": "Titanic Ruinous Angelus",
-    "name": "Titanic Ruinous Angelus",
-    "displayName": "Titanic Ruinous Angelus",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Ruinous_Angelus.png"
-  },
-  {
     "id": "Titanic Veil Horse",
     "name": "Titanic Veil Horse",
     "displayName": "Titanic Veil Horse",
@@ -21646,6 +21630,22 @@
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Scroll_Dragon.png"
+  },
+  {
+    "id": "Titanic Werewolf",
+    "name": "Titanic Werewolf",
+    "displayName": "Titanic Werewolf",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Werewolf.png"
+  },
+  {
+    "id": "Titanic Ruinous Angelus",
+    "name": "Titanic Ruinous Angelus",
+    "displayName": "Titanic Ruinous Angelus",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Ruinous_Angelus.png"
   },
   {
     "id": "Titanic Lucky Cat",
@@ -21672,44 +21672,12 @@
     "localPath": "PetSimulator99/images/exotics/Knight_Golem.png"
   },
   {
-    "id": "Veil Horse",
-    "name": "Veil Horse",
-    "displayName": "Veil Horse",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Veil_Horse.png"
-  },
-  {
-    "id": "Crystal Axolotl",
-    "name": "Crystal Axolotl",
-    "displayName": "Crystal Axolotl",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Crystal_Axolotl.png"
-  },
-  {
-    "id": "Crown",
-    "name": "Crown",
-    "displayName": "Crown",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Crown.png"
-  },
-  {
     "id": "Wicked Kirin",
     "name": "Wicked Kirin",
     "displayName": "Wicked Kirin",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Wicked_Kirin.png"
-  },
-  {
-    "id": "Wisp Griffin",
-    "name": "Wisp Griffin",
-    "displayName": "Wisp Griffin",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Wisp_Griffin.png"
   },
   {
     "id": "Mushroom Pixie",
@@ -21720,12 +21688,44 @@
     "localPath": "PetSimulator99/images/exotics/Mushroom_Pixie.png"
   },
   {
-    "id": "Huge Origami Bunny",
-    "name": "Huge Origami Bunny",
-    "displayName": "Huge Origami Bunny",
+    "id": "Crystal Axolotl",
+    "name": "Crystal Axolotl",
+    "displayName": "Crystal Axolotl",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Crystal_Axolotl.png"
+  },
+  {
+    "id": "Wisp Griffin",
+    "name": "Wisp Griffin",
+    "displayName": "Wisp Griffin",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Wisp_Griffin.png"
+  },
+  {
+    "id": "Crown",
+    "name": "Crown",
+    "displayName": "Crown",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Crown.png"
+  },
+  {
+    "id": "Veil Horse",
+    "name": "Veil Horse",
+    "displayName": "Veil Horse",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Veil_Horse.png"
+  },
+  {
+    "id": "Huge Crystal Axolotl",
+    "name": "Huge Crystal Axolotl",
+    "displayName": "Huge Crystal Axolotl",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Origami_Bunny.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Crystal_Axolotl.png"
   },
   {
     "id": "Huge Nebula Lion",
@@ -21734,6 +21734,22 @@
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Nebula_Lion.png"
+  },
+  {
+    "id": "Huge Cataclysm Bear",
+    "name": "Huge Cataclysm Bear",
+    "displayName": "Huge Cataclysm Bear",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Cataclysm_Bear.png"
+  },
+  {
+    "id": "Huge Origami Bunny",
+    "name": "Huge Origami Bunny",
+    "displayName": "Huge Origami Bunny",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Origami_Bunny.png"
   },
   {
     "id": "Huge Alienus Kitsune",
@@ -21752,20 +21768,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Eclipse_Owl.png"
   },
   {
-    "id": "Huge Cataclysm Bear",
-    "name": "Huge Cataclysm Bear",
-    "displayName": "Huge Cataclysm Bear",
+    "id": "Huge Angel Cow",
+    "name": "Huge Angel Cow",
+    "displayName": "Huge Angel Cow",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Cataclysm_Bear.png"
-  },
-  {
-    "id": "Huge Crystal Axolotl",
-    "name": "Huge Crystal Axolotl",
-    "displayName": "Huge Crystal Axolotl",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Crystal_Axolotl.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Angel_Cow.png"
   },
   {
     "id": "Huge Wicked Kirin",
@@ -21774,14 +21782,6 @@
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Wicked_Kirin.png"
-  },
-  {
-    "id": "Huge Angel Cow",
-    "name": "Huge Angel Cow",
-    "displayName": "Huge Angel Cow",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Angel_Cow.png"
   },
   {
     "id": "Huge Veil Horse",
@@ -21800,6 +21800,14 @@
     "localPath": "PetSimulator99/images/huge/Huge_Origami_Shark.png"
   },
   {
+    "id": "Titanic Origami Crane",
+    "name": "Titanic Origami Crane",
+    "displayName": "Titanic Origami Crane",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Origami_Crane.png"
+  },
+  {
     "id": "Titanic Arcane Void Cat",
     "name": "Titanic Arcane Void Cat",
     "displayName": "Titanic Arcane Void Cat",
@@ -21814,14 +21822,6 @@
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Angel_Cow.png"
-  },
-  {
-    "id": "Titanic Origami Crane",
-    "name": "Titanic Origami Crane",
-    "displayName": "Titanic Origami Crane",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Origami_Crane.png"
   },
   {
     "id": "Gargantuan Origami Kitsune",
@@ -21848,12 +21848,12 @@
     "localPath": "PetSimulator99/images/exotics/Sand_Turtle.png"
   },
   {
-    "id": "Sapphire Dragon",
-    "name": "Sapphire Dragon",
-    "displayName": "Sapphire Dragon",
+    "id": "Sprout Stag",
+    "name": "Sprout Stag",
+    "displayName": "Sprout Stag",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Sapphire_Dragon.png"
+    "localPath": "PetSimulator99/images/exotics/Sprout_Stag.png"
   },
   {
     "id": "Blossom Fox",
@@ -21864,12 +21864,12 @@
     "localPath": "PetSimulator99/images/exotics/Blossom_Fox.png"
   },
   {
-    "id": "Sprout Stag",
-    "name": "Sprout Stag",
-    "displayName": "Sprout Stag",
+    "id": "Sapphire Dragon",
+    "name": "Sapphire Dragon",
+    "displayName": "Sapphire Dragon",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Sprout_Stag.png"
+    "localPath": "PetSimulator99/images/exotics/Sapphire_Dragon.png"
   },
   {
     "id": "Honey Bee",
@@ -21928,22 +21928,6 @@
     "localPath": "PetSimulator99/images/exotics/Bubble_Bunny.png"
   },
   {
-    "id": "Wisp Owl",
-    "name": "Wisp Owl",
-    "displayName": "Wisp Owl",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Wisp_Owl.png"
-  },
-  {
-    "id": "Origami Shark",
-    "name": "Origami Shark",
-    "displayName": "Origami Shark",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Origami_Shark.png"
-  },
-  {
     "id": "Tiedye Elephant",
     "name": "Tiedye Elephant",
     "displayName": "Tiedye Elephant",
@@ -21958,6 +21942,22 @@
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Error_Dragon.png"
+  },
+  {
+    "id": "Wisp Owl",
+    "name": "Wisp Owl",
+    "displayName": "Wisp Owl",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Wisp_Owl.png"
+  },
+  {
+    "id": "Origami Shark",
+    "name": "Origami Shark",
+    "displayName": "Origami Shark",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Origami_Shark.png"
   },
   {
     "id": "Stacked Cat",
@@ -22080,6 +22080,14 @@
     "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Skateboard_Bulldog.png"
   },
   {
+    "id": "Huge Guest 666",
+    "name": "Huge Guest 666",
+    "displayName": "Huge Guest 666",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Guest_666.png"
+  },
+  {
     "id": "Huge Skin Stealer",
     "name": "Huge Skin Stealer",
     "displayName": "Huge Skin Stealer",
@@ -22094,14 +22102,6 @@
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Piggy_Piggy.png"
-  },
-  {
-    "id": "Huge Guest 666",
-    "name": "Huge Guest 666",
-    "displayName": "Huge Guest 666",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Guest_666.png"
   },
   {
     "id": "Huge Earth Dog",
@@ -22144,14 +22144,6 @@
     "localPath": "PetSimulator99/images/huge/Huge_Death_Moth.png"
   },
   {
-    "id": "Huge Faceling Raccoon",
-    "name": "Huge Faceling Raccoon",
-    "displayName": "Huge Faceling Raccoon",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Faceling_Raccoon.png"
-  },
-  {
     "id": "Huge Honey Bee",
     "name": "Huge Honey Bee",
     "displayName": "Huge Honey Bee",
@@ -22176,6 +22168,14 @@
     "localPath": "PetSimulator99/images/huge/Huge_Daydream_Fox.png"
   },
   {
+    "id": "Huge Faceling Raccoon",
+    "name": "Huge Faceling Raccoon",
+    "displayName": "Huge Faceling Raccoon",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Faceling_Raccoon.png"
+  },
+  {
     "id": "Titanic Partygoer Cat",
     "name": "Titanic Partygoer Cat",
     "displayName": "Titanic Partygoer Cat",
@@ -22184,20 +22184,20 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Partygoer_Cat.png"
   },
   {
-    "id": "Titanic Daydream Fox",
-    "name": "Titanic Daydream Fox",
-    "displayName": "Titanic Daydream Fox",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Daydream_Fox.png"
-  },
-  {
     "id": "Titanic Space Bat",
     "name": "Titanic Space Bat",
     "displayName": "Titanic Space Bat",
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Space_Bat.png"
+  },
+  {
+    "id": "Titanic Daydream Fox",
+    "name": "Titanic Daydream Fox",
+    "displayName": "Titanic Daydream Fox",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Daydream_Fox.png"
   },
   {
     "id": "Titanic Death Moth",
@@ -22224,20 +22224,20 @@
     "localPath": "PetSimulator99/images/exotics/Piggy_Piggy.png"
   },
   {
-    "id": "Partygoer Cat",
-    "name": "Partygoer Cat",
-    "displayName": "Partygoer Cat",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Partygoer_Cat.png"
-  },
-  {
     "id": "Daydream Fox",
     "name": "Daydream Fox",
     "displayName": "Daydream Fox",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Daydream_Fox.png"
+  },
+  {
+    "id": "Partygoer Cat",
+    "name": "Partygoer Cat",
+    "displayName": "Partygoer Cat",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Partygoer_Cat.png"
   },
   {
     "id": "Guest 666",
@@ -22264,6 +22264,14 @@
     "localPath": "PetSimulator99/images/exotics/Tripod_Octopus.png"
   },
   {
+    "id": "Death Moth",
+    "name": "Death Moth",
+    "displayName": "Death Moth",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Death_Moth.png"
+  },
+  {
     "id": "Skin Stealer",
     "name": "Skin Stealer",
     "displayName": "Skin Stealer",
@@ -22280,12 +22288,12 @@
     "localPath": "PetSimulator99/images/exotics/Omen.png"
   },
   {
-    "id": "Death Moth",
-    "name": "Death Moth",
-    "displayName": "Death Moth",
+    "id": "Moon Raccoon",
+    "name": "Moon Raccoon",
+    "displayName": "Moon Raccoon",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Death_Moth.png"
+    "localPath": "PetSimulator99/images/exotics/Moon_Raccoon.png"
   },
   {
     "id": "Memory Worm",
@@ -22294,14 +22302,6 @@
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Memory_Worm.png"
-  },
-  {
-    "id": "Moon Raccoon",
-    "name": "Moon Raccoon",
-    "displayName": "Moon Raccoon",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Moon_Raccoon.png"
   },
   {
     "id": "Mars Monkey",
@@ -22344,12 +22344,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Daydream_Axolotl.png"
   },
   {
-    "id": "Huge Smiley Penguin",
-    "name": "Huge Smiley Penguin",
-    "displayName": "Huge Smiley Penguin",
+    "id": "Huge Tripod Dominus",
+    "name": "Huge Tripod Dominus",
+    "displayName": "Huge Tripod Dominus",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Smiley_Penguin.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Tripod_Dominus.png"
   },
   {
     "id": "Huge Gamemaster Cat",
@@ -22360,20 +22360,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_Gamemaster_Cat.png"
   },
   {
+    "id": "Huge Smiley Penguin",
+    "name": "Huge Smiley Penguin",
+    "displayName": "Huge Smiley Penguin",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Smiley_Penguin.png"
+  },
+  {
     "id": "Huge Faceling Owl",
     "name": "Huge Faceling Owl",
     "displayName": "Huge Faceling Owl",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Faceling_Owl.png"
-  },
-  {
-    "id": "Huge Tripod Dominus",
-    "name": "Huge Tripod Dominus",
-    "displayName": "Huge Tripod Dominus",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Tripod_Dominus.png"
   },
   {
     "id": "Huge 1x1x1x1",
@@ -22400,22 +22400,6 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Smiley_Penguin.png"
   },
   {
-    "id": "1x1x1x1",
-    "name": "1x1x1x1",
-    "displayName": "1x1x1x1",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/1x1x1x1.png"
-  },
-  {
-    "id": "Gamemaster Cat",
-    "name": "Gamemaster Cat",
-    "displayName": "Gamemaster Cat",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Gamemaster_Cat.png"
-  },
-  {
     "id": "Smiley Penguin",
     "name": "Smiley Penguin",
     "displayName": "Smiley Penguin",
@@ -22430,14 +22414,6 @@
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Tripod_Dominus.png"
-  },
-  {
-    "id": "Partypooper Dog",
-    "name": "Partypooper Dog",
-    "displayName": "Partypooper Dog",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Partypooper_Dog.png"
   },
   {
     "id": "Daydream Axolotl",
@@ -22456,12 +22432,28 @@
     "localPath": "PetSimulator99/images/exotics/Faceling_Owl.png"
   },
   {
-    "id": "Gargantuan Soccerball Trophy Angelus",
-    "name": "Gargantuan Soccerball Trophy Angelus",
-    "displayName": "Gargantuan Soccerball Trophy Angelus",
-    "category": "gargantuan",
+    "id": "1x1x1x1",
+    "name": "1x1x1x1",
+    "displayName": "1x1x1x1",
+    "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Soccerball_Trophy_Angelus.png"
+    "localPath": "PetSimulator99/images/exotics/1x1x1x1.png"
+  },
+  {
+    "id": "Gamemaster Cat",
+    "name": "Gamemaster Cat",
+    "displayName": "Gamemaster Cat",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Gamemaster_Cat.png"
+  },
+  {
+    "id": "Partypooper Dog",
+    "name": "Partypooper Dog",
+    "displayName": "Partypooper Dog",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Partypooper_Dog.png"
   },
   {
     "id": "Gargantuan Storm Wolf",
@@ -22470,6 +22462,14 @@
     "category": "gargantuan",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Storm_Wolf.png"
+  },
+  {
+    "id": "Gargantuan Soccerball Trophy Angelus",
+    "name": "Gargantuan Soccerball Trophy Angelus",
+    "displayName": "Gargantuan Soccerball Trophy Angelus",
+    "category": "gargantuan",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Soccerball_Trophy_Angelus.png"
   },
   {
     "id": "Gargantuan Vapor Phoenix",
@@ -22488,30 +22488,6 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Soccerball_Cat.png"
   },
   {
-    "id": "Titanic Soccerball Trophy Angelus",
-    "name": "Titanic Soccerball Trophy Angelus",
-    "displayName": "Titanic Soccerball Trophy Angelus",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Soccerball_Trophy_Angelus.png"
-  },
-  {
-    "id": "Titanic Soccerball Griffin",
-    "name": "Titanic Soccerball Griffin",
-    "displayName": "Titanic Soccerball Griffin",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Soccerball_Griffin.png"
-  },
-  {
-    "id": "Titanic Cloud Dog",
-    "name": "Titanic Cloud Dog",
-    "displayName": "Titanic Cloud Dog",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Cloud_Dog.png"
-  },
-  {
     "id": "Titanic Vapor Dragon",
     "name": "Titanic Vapor Dragon",
     "displayName": "Titanic Vapor Dragon",
@@ -22526,6 +22502,30 @@
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Soccerball_Trophy_Dragon.png"
+  },
+  {
+    "id": "Titanic Soccerball Trophy Angelus",
+    "name": "Titanic Soccerball Trophy Angelus",
+    "displayName": "Titanic Soccerball Trophy Angelus",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Soccerball_Trophy_Angelus.png"
+  },
+  {
+    "id": "Titanic Cloud Dog",
+    "name": "Titanic Cloud Dog",
+    "displayName": "Titanic Cloud Dog",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Cloud_Dog.png"
+  },
+  {
+    "id": "Titanic Soccerball Griffin",
+    "name": "Titanic Soccerball Griffin",
+    "displayName": "Titanic Soccerball Griffin",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Soccerball_Griffin.png"
   },
   {
     "id": "Huge Soccerball Cat",
@@ -22552,6 +22552,22 @@
     "localPath": "PetSimulator99/images/huge/Huge_Vapor_Wolf.png"
   },
   {
+    "id": "Huge Soccerball Trophy Dragon",
+    "name": "Huge Soccerball Trophy Dragon",
+    "displayName": "Huge Soccerball Trophy Dragon",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Soccerball_Trophy_Dragon.png"
+  },
+  {
+    "id": "Huge Coach Chihuahua",
+    "name": "Huge Coach Chihuahua",
+    "displayName": "Huge Coach Chihuahua",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Coach_Chihuahua.png"
+  },
+  {
     "id": "Huge Soccerball Elephant",
     "name": "Huge Soccerball Elephant",
     "displayName": "Huge Soccerball Elephant",
@@ -22566,30 +22582,6 @@
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Jersey_Seal.png"
-  },
-  {
-    "id": "Huge Soccerball Trophy Dragon",
-    "name": "Huge Soccerball Trophy Dragon",
-    "displayName": "Huge Soccerball Trophy Dragon",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Soccerball_Trophy_Dragon.png"
-  },
-  {
-    "id": "Huge Vapor Cat",
-    "name": "Huge Vapor Cat",
-    "displayName": "Huge Vapor Cat",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Vapor_Cat.png"
-  },
-  {
-    "id": "Huge Coach Chihuahua",
-    "name": "Huge Coach Chihuahua",
-    "displayName": "Huge Coach Chihuahua",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Coach_Chihuahua.png"
   },
   {
     "id": "Huge Goalie Monkey",
@@ -22608,20 +22600,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Referee_Zebra.png"
   },
   {
-    "id": "Soccerball Red Panda",
-    "name": "Soccerball Red Panda",
-    "displayName": "Soccerball Red Panda",
-    "category": "exotics",
+    "id": "Huge Vapor Cat",
+    "name": "Huge Vapor Cat",
+    "displayName": "Huge Vapor Cat",
+    "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Soccerball_Red_Panda.png"
-  },
-  {
-    "id": "Soccerball Elephant",
-    "name": "Soccerball Elephant",
-    "displayName": "Soccerball Elephant",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Soccerball_Elephant.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Vapor_Cat.png"
   },
   {
     "id": "Jersey Seal",
@@ -22632,12 +22616,12 @@
     "localPath": "PetSimulator99/images/exotics/Jersey_Seal.png"
   },
   {
-    "id": "Soccerball Trophy Dragon",
-    "name": "Soccerball Trophy Dragon",
-    "displayName": "Soccerball Trophy Dragon",
+    "id": "Soccerball Griffin",
+    "name": "Soccerball Griffin",
+    "displayName": "Soccerball Griffin",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Soccerball_Trophy_Dragon.png"
+    "localPath": "PetSimulator99/images/exotics/Soccerball_Griffin.png"
   },
   {
     "id": "Soccerball Dog",
@@ -22648,12 +22632,20 @@
     "localPath": "PetSimulator99/images/exotics/Soccerball_Dog.png"
   },
   {
-    "id": "Soccerball Griffin",
-    "name": "Soccerball Griffin",
-    "displayName": "Soccerball Griffin",
+    "id": "Soccerball Elephant",
+    "name": "Soccerball Elephant",
+    "displayName": "Soccerball Elephant",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Soccerball_Griffin.png"
+    "localPath": "PetSimulator99/images/exotics/Soccerball_Elephant.png"
+  },
+  {
+    "id": "Soccerball Trophy Dragon",
+    "name": "Soccerball Trophy Dragon",
+    "displayName": "Soccerball Trophy Dragon",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Soccerball_Trophy_Dragon.png"
   },
   {
     "id": "Referee Zebra",
@@ -22662,6 +22654,14 @@
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Referee_Zebra.png"
+  },
+  {
+    "id": "Soccerball Red Panda",
+    "name": "Soccerball Red Panda",
+    "displayName": "Soccerball Red Panda",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Soccerball_Red_Panda.png"
   },
   {
     "id": "Vapor Wolf",
@@ -22688,14 +22688,6 @@
     "localPath": "PetSimulator99/images/exotics/Coach_Chihuahua.png"
   },
   {
-    "id": "Soccerball Jaguar",
-    "name": "Soccerball Jaguar",
-    "displayName": "Soccerball Jaguar",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Soccerball_Jaguar.png"
-  },
-  {
     "id": "Goalie Monkey",
     "name": "Goalie Monkey",
     "displayName": "Goalie Monkey",
@@ -22704,20 +22696,28 @@
     "localPath": "PetSimulator99/images/exotics/Goalie_Monkey.png"
   },
   {
-    "id": "Soccerball Cat",
-    "name": "Soccerball Cat",
-    "displayName": "Soccerball Cat",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Soccerball_Cat.png"
-  },
-  {
     "id": "Vapor Cat",
     "name": "Vapor Cat",
     "displayName": "Vapor Cat",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Vapor_Cat.png"
+  },
+  {
+    "id": "Soccerball Jaguar",
+    "name": "Soccerball Jaguar",
+    "displayName": "Soccerball Jaguar",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Soccerball_Jaguar.png"
+  },
+  {
+    "id": "Soccerball Cat",
+    "name": "Soccerball Cat",
+    "displayName": "Soccerball Cat",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Soccerball_Cat.png"
   },
   {
     "id": "Soccerball Trophy Angelus",
@@ -22736,14 +22736,6 @@
     "localPath": "PetSimulator99/images/exotics/Caterpillar.png"
   },
   {
-    "id": "Soccerball Goat",
-    "name": "Soccerball Goat",
-    "displayName": "Soccerball Goat",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Soccerball_Goat.png"
-  },
-  {
     "id": "Coach Corgi",
     "name": "Coach Corgi",
     "displayName": "Coach Corgi",
@@ -22760,12 +22752,28 @@
     "localPath": "PetSimulator99/images/exotics/Jackalope.png"
   },
   {
+    "id": "Soccerball Goat",
+    "name": "Soccerball Goat",
+    "displayName": "Soccerball Goat",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Soccerball_Goat.png"
+  },
+  {
     "id": "Soccerball Galaxy Wolf",
     "name": "Soccerball Galaxy Wolf",
     "displayName": "Soccerball Galaxy Wolf",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Soccerball_Galaxy_Wolf.png"
+  },
+  {
+    "id": "Jersey Lion",
+    "name": "Jersey Lion",
+    "displayName": "Jersey Lion",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Jersey_Lion.png"
   },
   {
     "id": "Goalie Octopus",
@@ -22776,12 +22784,12 @@
     "localPath": "PetSimulator99/images/exotics/Goalie_Octopus.png"
   },
   {
-    "id": "Soccerball Kangaroo",
-    "name": "Soccerball Kangaroo",
-    "displayName": "Soccerball Kangaroo",
+    "id": "Soccer Trophy Golem",
+    "name": "Soccer Trophy Golem",
+    "displayName": "Soccer Trophy Golem",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Soccerball_Kangaroo.png"
+    "localPath": "PetSimulator99/images/exotics/Soccer_Trophy_Golem.png"
   },
   {
     "id": "Soccerball Polar Bear",
@@ -22800,20 +22808,12 @@
     "localPath": "PetSimulator99/images/exotics/Referee_Dalmatian.png"
   },
   {
-    "id": "Jersey Lion",
-    "name": "Jersey Lion",
-    "displayName": "Jersey Lion",
+    "id": "Soccerball Kangaroo",
+    "name": "Soccerball Kangaroo",
+    "displayName": "Soccerball Kangaroo",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Jersey_Lion.png"
-  },
-  {
-    "id": "Soccer Trophy Golem",
-    "name": "Soccer Trophy Golem",
-    "displayName": "Soccer Trophy Golem",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Soccer_Trophy_Golem.png"
+    "localPath": "PetSimulator99/images/exotics/Soccerball_Kangaroo.png"
   },
   {
     "id": "Titanic Soccer Trophy Golem",
@@ -22832,14 +22832,6 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Goalie_Octopus.png"
   },
   {
-    "id": "Titanic Soccerball Goat",
-    "name": "Titanic Soccerball Goat",
-    "displayName": "Titanic Soccerball Goat",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Soccerball_Goat.png"
-  },
-  {
     "id": "Titanic Soccerball Galaxy Wolf",
     "name": "Titanic Soccerball Galaxy Wolf",
     "displayName": "Titanic Soccerball Galaxy Wolf",
@@ -22854,6 +22846,14 @@
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Jersey_Lion.png"
+  },
+  {
+    "id": "Titanic Soccerball Goat",
+    "name": "Titanic Soccerball Goat",
+    "displayName": "Titanic Soccerball Goat",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Soccerball_Goat.png"
   },
   {
     "id": "Huge Goalie Octopus",
@@ -22872,12 +22872,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Soccerball_Goat.png"
   },
   {
-    "id": "Huge Referee Dalmatian",
-    "name": "Huge Referee Dalmatian",
-    "displayName": "Huge Referee Dalmatian",
+    "id": "Huge Jersey Lion",
+    "name": "Huge Jersey Lion",
+    "displayName": "Huge Jersey Lion",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Referee_Dalmatian.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Jersey_Lion.png"
   },
   {
     "id": "Huge Soccerball Galaxy Wolf",
@@ -22888,12 +22888,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Soccerball_Galaxy_Wolf.png"
   },
   {
-    "id": "Huge Jersey Lion",
-    "name": "Huge Jersey Lion",
-    "displayName": "Huge Jersey Lion",
+    "id": "Huge Referee Dalmatian",
+    "name": "Huge Referee Dalmatian",
+    "displayName": "Huge Referee Dalmatian",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Jersey_Lion.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Referee_Dalmatian.png"
   },
   {
     "id": "Huge Coach Corgi",
@@ -22920,14 +22920,6 @@
     "localPath": "PetSimulator99/images/huge/Huge_Soccer_Trophy_Golem.png"
   },
   {
-    "id": "Samurai Kitsune",
-    "name": "Samurai Kitsune",
-    "displayName": "Samurai Kitsune",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Samurai_Kitsune.png"
-  },
-  {
     "id": "Bastet Cat",
     "name": "Bastet Cat",
     "displayName": "Bastet Cat",
@@ -22952,20 +22944,12 @@
     "localPath": "PetSimulator99/images/exotics/Steppe_Wolf.png"
   },
   {
-    "id": "Caveman Bear",
-    "name": "Caveman Bear",
-    "displayName": "Caveman Bear",
+    "id": "Samurai Kitsune",
+    "name": "Samurai Kitsune",
+    "displayName": "Samurai Kitsune",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Caveman_Bear.png"
-  },
-  {
-    "id": "Horus Falcon",
-    "name": "Horus Falcon",
-    "displayName": "Horus Falcon",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Horus_Falcon.png"
+    "localPath": "PetSimulator99/images/exotics/Samurai_Kitsune.png"
   },
   {
     "id": "Triumphant Eagle",
@@ -22976,12 +22960,44 @@
     "localPath": "PetSimulator99/images/exotics/Triumphant_Eagle.png"
   },
   {
+    "id": "Horus Falcon",
+    "name": "Horus Falcon",
+    "displayName": "Horus Falcon",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Horus_Falcon.png"
+  },
+  {
     "id": "Legionary Bear",
     "name": "Legionary Bear",
     "displayName": "Legionary Bear",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Legionary_Bear.png"
+  },
+  {
+    "id": "Caveman Bear",
+    "name": "Caveman Bear",
+    "displayName": "Caveman Bear",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Caveman_Bear.png"
+  },
+  {
+    "id": "Super Fluffy Unicorn",
+    "name": "Super Fluffy Unicorn",
+    "displayName": "Super Fluffy Unicorn",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Super_Fluffy_Unicorn.png"
+  },
+  {
+    "id": "Fenrir Wolf",
+    "name": "Fenrir Wolf",
+    "displayName": "Fenrir Wolf",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Fenrir_Wolf.png"
   },
   {
     "id": "Super Fluffy Bunny",
@@ -23000,12 +23016,12 @@
     "localPath": "PetSimulator99/images/exotics/Druid_Owl.png"
   },
   {
-    "id": "Super Fluffy Unicorn",
-    "name": "Super Fluffy Unicorn",
-    "displayName": "Super Fluffy Unicorn",
+    "id": "Crusader Dragon",
+    "name": "Crusader Dragon",
+    "displayName": "Crusader Dragon",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Super_Fluffy_Unicorn.png"
+    "localPath": "PetSimulator99/images/exotics/Crusader_Dragon.png"
   },
   {
     "id": "Super Fluffy Panda",
@@ -23016,36 +23032,12 @@
     "localPath": "PetSimulator99/images/exotics/Super_Fluffy_Panda.png"
   },
   {
-    "id": "Fenrir Wolf",
-    "name": "Fenrir Wolf",
-    "displayName": "Fenrir Wolf",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Fenrir_Wolf.png"
-  },
-  {
-    "id": "Crusader Dragon",
-    "name": "Crusader Dragon",
-    "displayName": "Crusader Dragon",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Crusader_Dragon.png"
-  },
-  {
     "id": "Mammoth Elephant",
     "name": "Mammoth Elephant",
     "displayName": "Mammoth Elephant",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Mammoth_Elephant.png"
-  },
-  {
-    "id": "Gargantuan Super Fluffy Cat",
-    "name": "Gargantuan Super Fluffy Cat",
-    "displayName": "Gargantuan Super Fluffy Cat",
-    "category": "gargantuan",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Super_Fluffy_Cat.png"
   },
   {
     "id": "Gargantuan Samurai Kitsune",
@@ -23056,12 +23048,12 @@
     "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Samurai_Kitsune.png"
   },
   {
-    "id": "Titanic Lunar Deer",
-    "name": "Titanic Lunar Deer",
-    "displayName": "Titanic Lunar Deer",
-    "category": "titanic",
+    "id": "Gargantuan Super Fluffy Cat",
+    "name": "Gargantuan Super Fluffy Cat",
+    "displayName": "Gargantuan Super Fluffy Cat",
+    "category": "gargantuan",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Lunar_Deer.png"
+    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Super_Fluffy_Cat.png"
   },
   {
     "id": "Titanic Legionary Bear",
@@ -23080,6 +23072,14 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Super_Fluffy_Corgi.png"
   },
   {
+    "id": "Titanic Lunar Deer",
+    "name": "Titanic Lunar Deer",
+    "displayName": "Titanic Lunar Deer",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Lunar_Deer.png"
+  },
+  {
     "id": "Titanic Crusader Dragon",
     "name": "Titanic Crusader Dragon",
     "displayName": "Titanic Crusader Dragon",
@@ -23096,20 +23096,20 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Caveman_Bear.png"
   },
   {
-    "id": "Huge Lunar Fox",
-    "name": "Huge Lunar Fox",
-    "displayName": "Huge Lunar Fox",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Lunar_Fox.png"
-  },
-  {
     "id": "Huge Super Fluffy Panda",
     "name": "Huge Super Fluffy Panda",
     "displayName": "Huge Super Fluffy Panda",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Super_Fluffy_Panda.png"
+  },
+  {
+    "id": "Huge Lunar Fox",
+    "name": "Huge Lunar Fox",
+    "displayName": "Huge Lunar Fox",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Lunar_Fox.png"
   },
   {
     "id": "Huge Horus Falcon",
@@ -23120,12 +23120,28 @@
     "localPath": "PetSimulator99/images/huge/Huge_Horus_Falcon.png"
   },
   {
+    "id": "Huge Druid Owl",
+    "name": "Huge Druid Owl",
+    "displayName": "Huge Druid Owl",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Druid_Owl.png"
+  },
+  {
     "id": "Huge Super Fluffy Unicorn",
     "name": "Huge Super Fluffy Unicorn",
     "displayName": "Huge Super Fluffy Unicorn",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Super_Fluffy_Unicorn.png"
+  },
+  {
+    "id": "Huge Mammoth Elephant",
+    "name": "Huge Mammoth Elephant",
+    "displayName": "Huge Mammoth Elephant",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Mammoth_Elephant.png"
   },
   {
     "id": "Huge Triumphant Eagle",
@@ -23144,22 +23160,6 @@
     "localPath": "PetSimulator99/images/huge/Huge_Fenrir_Wolf.png"
   },
   {
-    "id": "Huge Druid Owl",
-    "name": "Huge Druid Owl",
-    "displayName": "Huge Druid Owl",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Druid_Owl.png"
-  },
-  {
-    "id": "Huge Mammoth Elephant",
-    "name": "Huge Mammoth Elephant",
-    "displayName": "Huge Mammoth Elephant",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Mammoth_Elephant.png"
-  },
-  {
     "id": "Huge Steppe Wolf",
     "name": "Huge Steppe Wolf",
     "displayName": "Huge Steppe Wolf",
@@ -23168,20 +23168,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_Steppe_Wolf.png"
   },
   {
-    "id": "Genie Fox",
-    "name": "Genie Fox",
-    "displayName": "Genie Fox",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Genie_Fox.png"
-  },
-  {
     "id": "Jewel Peacock",
     "name": "Jewel Peacock",
     "displayName": "Jewel Peacock",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Jewel_Peacock.png"
+  },
+  {
+    "id": "Genie Fox",
+    "name": "Genie Fox",
+    "displayName": "Genie Fox",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Genie_Fox.png"
   },
   {
     "id": "Gargantuan Capybara",
@@ -23224,20 +23224,20 @@
     "localPath": "PetSimulator99/images/exotics/Warrior_Jaguar.png"
   },
   {
-    "id": "Huge Genie Fox",
-    "name": "Huge Genie Fox",
-    "displayName": "Huge Genie Fox",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Genie_Fox.png"
-  },
-  {
     "id": "Huge Jewel Peacock",
     "name": "Huge Jewel Peacock",
     "displayName": "Huge Jewel Peacock",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Jewel_Peacock.png"
+  },
+  {
+    "id": "Huge Genie Fox",
+    "name": "Huge Genie Fox",
+    "displayName": "Huge Genie Fox",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Genie_Fox.png"
   },
   {
     "id": "Huge War Elephant",
@@ -23248,20 +23248,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_War_Elephant.png"
   },
   {
-    "id": "Huge Naga Cobra",
-    "name": "Huge Naga Cobra",
-    "displayName": "Huge Naga Cobra",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Naga_Cobra.png"
-  },
-  {
     "id": "Huge Temple Toucan",
     "name": "Huge Temple Toucan",
     "displayName": "Huge Temple Toucan",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Temple_Toucan.png"
+  },
+  {
+    "id": "Huge Naga Cobra",
+    "name": "Huge Naga Cobra",
+    "displayName": "Huge Naga Cobra",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Naga_Cobra.png"
   },
   {
     "id": "Huge Warrior Jaguar",
@@ -23296,6 +23296,38 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Warrior_Jaguar.png"
   },
   {
+    "id": "Holofoil Hammerhead",
+    "name": "Holofoil Hammerhead",
+    "displayName": "Holofoil Hammerhead",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Holofoil_Hammerhead.png"
+  },
+  {
+    "id": "Holofoil Tiger",
+    "name": "Holofoil Tiger",
+    "displayName": "Holofoil Tiger",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Holofoil_Tiger.png"
+  },
+  {
+    "id": "Watering Can Elephant",
+    "name": "Watering Can Elephant",
+    "displayName": "Watering Can Elephant",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Watering_Can_Elephant.png"
+  },
+  {
+    "id": "Paradise Phoenix",
+    "name": "Paradise Phoenix",
+    "displayName": "Paradise Phoenix",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Paradise_Phoenix.png"
+  },
+  {
     "id": "Holofoil Axolotl",
     "name": "Holofoil Axolotl",
     "displayName": "Holofoil Axolotl",
@@ -23312,36 +23344,12 @@
     "localPath": "PetSimulator99/images/exotics/Lotus_Otter.png"
   },
   {
-    "id": "Paradise Phoenix",
-    "name": "Paradise Phoenix",
-    "displayName": "Paradise Phoenix",
-    "category": "exotics",
+    "id": "Gargantuan Rose Wolf",
+    "name": "Gargantuan Rose Wolf",
+    "displayName": "Gargantuan Rose Wolf",
+    "category": "gargantuan",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Paradise_Phoenix.png"
-  },
-  {
-    "id": "Holofoil Tiger",
-    "name": "Holofoil Tiger",
-    "displayName": "Holofoil Tiger",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Holofoil_Tiger.png"
-  },
-  {
-    "id": "Holofoil Hammerhead",
-    "name": "Holofoil Hammerhead",
-    "displayName": "Holofoil Hammerhead",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Holofoil_Hammerhead.png"
-  },
-  {
-    "id": "Watering Can Elephant",
-    "name": "Watering Can Elephant",
-    "displayName": "Watering Can Elephant",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Watering_Can_Elephant.png"
+    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Rose_Wolf.png"
   },
   {
     "id": "Gargantuan Holofoil Agony",
@@ -23352,14 +23360,6 @@
     "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Holofoil_Agony.png"
   },
   {
-    "id": "Gargantuan Rose Wolf",
-    "name": "Gargantuan Rose Wolf",
-    "displayName": "Gargantuan Rose Wolf",
-    "category": "gargantuan",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Rose_Wolf.png"
-  },
-  {
     "id": "Titanic Holofoil Hippomelon",
     "name": "Titanic Holofoil Hippomelon",
     "displayName": "Titanic Holofoil Hippomelon",
@@ -23368,20 +23368,20 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Holofoil_Hippomelon.png"
   },
   {
-    "id": "Titanic Carrot Crocodile",
-    "name": "Titanic Carrot Crocodile",
-    "displayName": "Titanic Carrot Crocodile",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Carrot_Crocodile.png"
-  },
-  {
     "id": "Titanic Garden Golem",
     "name": "Titanic Garden Golem",
     "displayName": "Titanic Garden Golem",
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Garden_Golem.png"
+  },
+  {
+    "id": "Titanic Carrot Crocodile",
+    "name": "Titanic Carrot Crocodile",
+    "displayName": "Titanic Carrot Crocodile",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Carrot_Crocodile.png"
   },
   {
     "id": "Titanic Lotus Otter",
@@ -23400,28 +23400,12 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Gummy_Bear.png"
   },
   {
-    "id": "Huge Potted Puppy",
-    "name": "Huge Potted Puppy",
-    "displayName": "Huge Potted Puppy",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Potted_Puppy.png"
-  },
-  {
     "id": "Huge Watering Can Elephant",
     "name": "Huge Watering Can Elephant",
     "displayName": "Huge Watering Can Elephant",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Watering_Can_Elephant.png"
-  },
-  {
-    "id": "Huge Turnip Hamster",
-    "name": "Huge Turnip Hamster",
-    "displayName": "Huge Turnip Hamster",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Turnip_Hamster.png"
   },
   {
     "id": "Huge Gummy Fox",
@@ -23432,20 +23416,36 @@
     "localPath": "PetSimulator99/images/huge/Huge_Gummy_Fox.png"
   },
   {
-    "id": "Huge Bloom Wyrm",
-    "name": "Huge Bloom Wyrm",
-    "displayName": "Huge Bloom Wyrm",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Bloom_Wyrm.png"
-  },
-  {
     "id": "Huge Holofoil Axolotl",
     "name": "Huge Holofoil Axolotl",
     "displayName": "Huge Holofoil Axolotl",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Holofoil_Axolotl.png"
+  },
+  {
+    "id": "Huge Turnip Hamster",
+    "name": "Huge Turnip Hamster",
+    "displayName": "Huge Turnip Hamster",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Turnip_Hamster.png"
+  },
+  {
+    "id": "Huge Potted Puppy",
+    "name": "Huge Potted Puppy",
+    "displayName": "Huge Potted Puppy",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Potted_Puppy.png"
+  },
+  {
+    "id": "Huge Bloom Wyrm",
+    "name": "Huge Bloom Wyrm",
+    "displayName": "Huge Bloom Wyrm",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Bloom_Wyrm.png"
   },
   {
     "id": "Huge Paradise Phoenix",
@@ -23504,20 +23504,20 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Diamond_Penguin.png"
   },
   {
-    "id": "Titanic Diamond Capybara",
-    "name": "Titanic Diamond Capybara",
-    "displayName": "Titanic Diamond Capybara",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Diamond_Capybara.png"
-  },
-  {
     "id": "Titanic Chili Chinchilla",
     "name": "Titanic Chili Chinchilla",
     "displayName": "Titanic Chili Chinchilla",
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Chili_Chinchilla.png"
+  },
+  {
+    "id": "Titanic Diamond Capybara",
+    "name": "Titanic Diamond Capybara",
+    "displayName": "Titanic Diamond Capybara",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Diamond_Capybara.png"
   },
   {
     "id": "Titanic Wistera Wyvern",
@@ -23528,14 +23528,6 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Wistera_Wyvern.png"
   },
   {
-    "id": "Titanic Zucchini Zebra",
-    "name": "Titanic Zucchini Zebra",
-    "displayName": "Titanic Zucchini Zebra",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Zucchini_Zebra.png"
-  },
-  {
     "id": "Titanic Blossom Kitsune",
     "name": "Titanic Blossom Kitsune",
     "displayName": "Titanic Blossom Kitsune",
@@ -23544,12 +23536,12 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Blossom_Kitsune.png"
   },
   {
-    "id": "Huge Artichoke Armadillo",
-    "name": "Huge Artichoke Armadillo",
-    "displayName": "Huge Artichoke Armadillo",
-    "category": "huge",
+    "id": "Titanic Zucchini Zebra",
+    "name": "Titanic Zucchini Zebra",
+    "displayName": "Titanic Zucchini Zebra",
+    "category": "titanic",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Artichoke_Armadillo.png"
+    "localPath": "PetSimulator99/images/titanic/Titanic_Zucchini_Zebra.png"
   },
   {
     "id": "Huge Leek Lizard",
@@ -23576,6 +23568,14 @@
     "localPath": "PetSimulator99/images/huge/Huge_Corn_Minotaur.png"
   },
   {
+    "id": "Huge Artichoke Armadillo",
+    "name": "Huge Artichoke Armadillo",
+    "displayName": "Huge Artichoke Armadillo",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Artichoke_Armadillo.png"
+  },
+  {
     "id": "Huge Garlic Chick",
     "name": "Huge Garlic Chick",
     "displayName": "Huge Garlic Chick",
@@ -23592,12 +23592,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Broccoli_Dino.png"
   },
   {
-    "id": "Huge Beet Beaver",
-    "name": "Huge Beet Beaver",
-    "displayName": "Huge Beet Beaver",
+    "id": "Huge Diamond Penguin",
+    "name": "Huge Diamond Penguin",
+    "displayName": "Huge Diamond Penguin",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Beet_Beaver.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Diamond_Penguin.png"
   },
   {
     "id": "Huge Wistera Wyvern",
@@ -23608,12 +23608,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Wistera_Wyvern.png"
   },
   {
-    "id": "Huge Diamond Penguin",
-    "name": "Huge Diamond Penguin",
-    "displayName": "Huge Diamond Penguin",
+    "id": "Huge Beet Beaver",
+    "name": "Huge Beet Beaver",
+    "displayName": "Huge Beet Beaver",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Diamond_Penguin.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Beet_Beaver.png"
   },
   {
     "id": "Pinata Cat",
@@ -23672,14 +23672,6 @@
     "localPath": "PetSimulator99/images/exotics/Sombrero_Corgi.png"
   },
   {
-    "id": "Sugar Skull Owl",
-    "name": "Sugar Skull Owl",
-    "displayName": "Sugar Skull Owl",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Sugar_Skull_Owl.png"
-  },
-  {
     "id": "Alebrije Crocodile",
     "name": "Alebrije Crocodile",
     "displayName": "Alebrije Crocodile",
@@ -23694,6 +23686,14 @@
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Tokusatsu_Crab.png"
+  },
+  {
+    "id": "Sugar Skull Owl",
+    "name": "Sugar Skull Owl",
+    "displayName": "Sugar Skull Owl",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Sugar_Skull_Owl.png"
   },
   {
     "id": "Sugar Skull Raccoon",
@@ -23760,28 +23760,20 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Grumpy_Cat.png"
   },
   {
-    "id": "Titanic Pinata Cat",
-    "name": "Titanic Pinata Cat",
-    "displayName": "Titanic Pinata Cat",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Pinata_Cat.png"
-  },
-  {
-    "id": "Titanic Sombrero Corgi",
-    "name": "Titanic Sombrero Corgi",
-    "displayName": "Titanic Sombrero Corgi",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Sombrero_Corgi.png"
-  },
-  {
     "id": "Titanic Ninja Capybara",
     "name": "Titanic Ninja Capybara",
     "displayName": "Titanic Ninja Capybara",
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Ninja_Capybara.png"
+  },
+  {
+    "id": "Titanic Pinata Cat",
+    "name": "Titanic Pinata Cat",
+    "displayName": "Titanic Pinata Cat",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Pinata_Cat.png"
   },
   {
     "id": "Titanic Alebrije Pegasus",
@@ -23792,12 +23784,12 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Alebrije_Pegasus.png"
   },
   {
-    "id": "Huge Tokusatsu Crab",
-    "name": "Huge Tokusatsu Crab",
-    "displayName": "Huge Tokusatsu Crab",
-    "category": "huge",
+    "id": "Titanic Sombrero Corgi",
+    "name": "Titanic Sombrero Corgi",
+    "displayName": "Titanic Sombrero Corgi",
+    "category": "titanic",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Tokusatsu_Crab.png"
+    "localPath": "PetSimulator99/images/titanic/Titanic_Sombrero_Corgi.png"
   },
   {
     "id": "Huge Tokusatsu Sabertooth",
@@ -23806,6 +23798,14 @@
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Tokusatsu_Sabertooth.png"
+  },
+  {
+    "id": "Huge Tokusatsu Crab",
+    "name": "Huge Tokusatsu Crab",
+    "displayName": "Huge Tokusatsu Crab",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Tokusatsu_Crab.png"
   },
   {
     "id": "Huge Ninja Cat",
@@ -23824,20 +23824,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_Sombrero_Axolotl.png"
   },
   {
+    "id": "Huge Pinata Monkey",
+    "name": "Huge Pinata Monkey",
+    "displayName": "Huge Pinata Monkey",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Pinata_Monkey.png"
+  },
+  {
     "id": "Huge Sugar Skull Skunk",
     "name": "Huge Sugar Skull Skunk",
     "displayName": "Huge Sugar Skull Skunk",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Sugar_Skull_Skunk.png"
-  },
-  {
-    "id": "Huge Alebrije Crocodile",
-    "name": "Huge Alebrije Crocodile",
-    "displayName": "Huge Alebrije Crocodile",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Alebrije_Crocodile.png"
   },
   {
     "id": "Huge Pinata Dog",
@@ -23848,12 +23848,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Pinata_Dog.png"
   },
   {
-    "id": "Huge Pinata Monkey",
-    "name": "Huge Pinata Monkey",
-    "displayName": "Huge Pinata Monkey",
+    "id": "Huge Alebrije Crocodile",
+    "name": "Huge Alebrije Crocodile",
+    "displayName": "Huge Alebrije Crocodile",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Pinata_Monkey.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Alebrije_Crocodile.png"
   },
   {
     "id": "Gargantuan Stealth Dragon",
@@ -23896,6 +23896,14 @@
     "localPath": "PetSimulator99/images/exotics/Marigold_Donkey.png"
   },
   {
+    "id": "Mariachi Capybara",
+    "name": "Mariachi Capybara",
+    "displayName": "Mariachi Capybara",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Mariachi_Capybara.png"
+  },
+  {
     "id": "Desert Coyote",
     "name": "Desert Coyote",
     "displayName": "Desert Coyote",
@@ -23910,14 +23918,6 @@
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Desert_Scorpion.png"
-  },
-  {
-    "id": "Mariachi Capybara",
-    "name": "Mariachi Capybara",
-    "displayName": "Mariachi Capybara",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Mariachi_Capybara.png"
   },
   {
     "id": "Catrin Dog",
@@ -24016,20 +24016,20 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Desert_Scorpion.png"
   },
   {
-    "id": "Titanic Sombrero Chihuahua",
-    "name": "Titanic Sombrero Chihuahua",
-    "displayName": "Titanic Sombrero Chihuahua",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Sombrero_Chihuahua.png"
-  },
-  {
     "id": "Titanic Mariachi Capybara",
     "name": "Titanic Mariachi Capybara",
     "displayName": "Titanic Mariachi Capybara",
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Mariachi_Capybara.png"
+  },
+  {
+    "id": "Titanic Sombrero Chihuahua",
+    "name": "Titanic Sombrero Chihuahua",
+    "displayName": "Titanic Sombrero Chihuahua",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Sombrero_Chihuahua.png"
   },
   {
     "id": "Titanic Lucky Block Hydra Noob",
@@ -24080,14 +24080,6 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Lucky_Peacock.png"
   },
   {
-    "id": "Huge Lucky Stacked Bunny",
-    "name": "Huge Lucky Stacked Bunny",
-    "displayName": "Huge Lucky Stacked Bunny",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Lucky_Stacked_Bunny.png"
-  },
-  {
     "id": "Huge Cardboard Shark",
     "name": "Huge Cardboard Shark",
     "displayName": "Huge Cardboard Shark",
@@ -24096,28 +24088,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_Cardboard_Shark.png"
   },
   {
+    "id": "Huge Lucky Stacked Bunny",
+    "name": "Huge Lucky Stacked Bunny",
+    "displayName": "Huge Lucky Stacked Bunny",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Lucky_Stacked_Bunny.png"
+  },
+  {
     "id": "Huge Lucky Stacked Capybara",
     "name": "Huge Lucky Stacked Capybara",
     "displayName": "Huge Lucky Stacked Capybara",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Lucky_Stacked_Capybara.png"
-  },
-  {
-    "id": "Huge Lucky Surprise Ducky",
-    "name": "Huge Lucky Surprise Ducky",
-    "displayName": "Huge Lucky Surprise Ducky",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Lucky_Surprise_Ducky.png"
-  },
-  {
-    "id": "Huge Lucky Surprise Unicorn",
-    "name": "Huge Lucky Surprise Unicorn",
-    "displayName": "Huge Lucky Surprise Unicorn",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Lucky_Surprise_Unicorn.png"
   },
   {
     "id": "Huge Cardboard Blobfish",
@@ -24134,6 +24118,22 @@
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Royal_Cloud_Corgi.png"
+  },
+  {
+    "id": "Huge Lucky Surprise Unicorn",
+    "name": "Huge Lucky Surprise Unicorn",
+    "displayName": "Huge Lucky Surprise Unicorn",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Lucky_Surprise_Unicorn.png"
+  },
+  {
+    "id": "Huge Lucky Surprise Ducky",
+    "name": "Huge Lucky Surprise Ducky",
+    "displayName": "Huge Lucky Surprise Ducky",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Lucky_Surprise_Ducky.png"
   },
   {
     "id": "Huge Lucky Stacked Elephant",
@@ -24216,20 +24216,20 @@
     "localPath": "PetSimulator99/images/exotics/Lucky_Surprise_Unicorn.png"
   },
   {
-    "id": "Lucky Stacked Bunny",
-    "name": "Lucky Stacked Bunny",
-    "displayName": "Lucky Stacked Bunny",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Lucky_Stacked_Bunny.png"
-  },
-  {
     "id": "Lucky Block Dino",
     "name": "Lucky Block Dino",
     "displayName": "Lucky Block Dino",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Lucky_Block_Dino.png"
+  },
+  {
+    "id": "Lucky Stacked Bunny",
+    "name": "Lucky Stacked Bunny",
+    "displayName": "Lucky Stacked Bunny",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Lucky_Stacked_Bunny.png"
   },
   {
     "id": "Lucky Surprise Ducky",
@@ -24256,20 +24256,20 @@
     "localPath": "PetSimulator99/images/exotics/Lucky_Stacked_Elephant.png"
   },
   {
-    "id": "Lucky Block Hydra Noob",
-    "name": "Lucky Block Hydra Noob",
-    "displayName": "Lucky Block Hydra Noob",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Lucky_Block_Hydra_Noob.png"
-  },
-  {
     "id": "Lucky Surprise Cat",
     "name": "Lucky Surprise Cat",
     "displayName": "Lucky Surprise Cat",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Lucky_Surprise_Cat.png"
+  },
+  {
+    "id": "Lucky Block Hydra Noob",
+    "name": "Lucky Block Hydra Noob",
+    "displayName": "Lucky Block Hydra Noob",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Lucky_Block_Hydra_Noob.png"
   },
   {
     "id": "Gargantuan Cardboard Dominus Astra",
@@ -24312,20 +24312,12 @@
     "localPath": "PetSimulator99/images/exotics/Lucky_Bearserker.png"
   },
   {
-    "id": "Lucky Surprise Dragon",
-    "name": "Lucky Surprise Dragon",
-    "displayName": "Lucky Surprise Dragon",
+    "id": "Lucky Surprise Axolotl",
+    "name": "Lucky Surprise Axolotl",
+    "displayName": "Lucky Surprise Axolotl",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Lucky_Surprise_Dragon.png"
-  },
-  {
-    "id": "Lucky Sticky Lamb",
-    "name": "Lucky Sticky Lamb",
-    "displayName": "Lucky Sticky Lamb",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Lucky_Sticky_Lamb.png"
+    "localPath": "PetSimulator99/images/exotics/Lucky_Surprise_Axolotl.png"
   },
   {
     "id": "Lucky Stacked Walrus",
@@ -24336,12 +24328,20 @@
     "localPath": "PetSimulator99/images/exotics/Lucky_Stacked_Walrus.png"
   },
   {
-    "id": "Lucky Surprise Axolotl",
-    "name": "Lucky Surprise Axolotl",
-    "displayName": "Lucky Surprise Axolotl",
+    "id": "Lucky Sticky Lamb",
+    "name": "Lucky Sticky Lamb",
+    "displayName": "Lucky Sticky Lamb",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Lucky_Surprise_Axolotl.png"
+    "localPath": "PetSimulator99/images/exotics/Lucky_Sticky_Lamb.png"
+  },
+  {
+    "id": "Lucky Surprise Dragon",
+    "name": "Lucky Surprise Dragon",
+    "displayName": "Lucky Surprise Dragon",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Lucky_Surprise_Dragon.png"
   },
   {
     "id": "Lucky Sticky Hedgehog",
@@ -24432,6 +24432,14 @@
     "localPath": "PetSimulator99/images/huge/Huge_Lucky_Stacked_Agony.png"
   },
   {
+    "id": "Gamer Panda",
+    "name": "Gamer Panda",
+    "displayName": "Gamer Panda",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Gamer_Panda.png"
+  },
+  {
     "id": "Ornate Phoenix",
     "name": "Ornate Phoenix",
     "displayName": "Ornate Phoenix",
@@ -24456,12 +24464,12 @@
     "localPath": "PetSimulator99/images/exotics/Ornate_Koi_Fish.png"
   },
   {
-    "id": "Gamer Panda",
-    "name": "Gamer Panda",
-    "displayName": "Gamer Panda",
+    "id": "Gamer Hamster",
+    "name": "Gamer Hamster",
+    "displayName": "Gamer Hamster",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Gamer_Panda.png"
+    "localPath": "PetSimulator99/images/exotics/Gamer_Hamster.png"
   },
   {
     "id": "Gamer Frog",
@@ -24472,20 +24480,20 @@
     "localPath": "PetSimulator99/images/exotics/Gamer_Frog.png"
   },
   {
-    "id": "Gamer Hamster",
-    "name": "Gamer Hamster",
-    "displayName": "Gamer Hamster",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Gamer_Hamster.png"
-  },
-  {
     "id": "Highlighter Dragon",
     "name": "Highlighter Dragon",
     "displayName": "Highlighter Dragon",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Highlighter_Dragon.png"
+  },
+  {
+    "id": "Arcade Bat",
+    "name": "Arcade Bat",
+    "displayName": "Arcade Bat",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Arcade_Bat.png"
   },
   {
     "id": "Highlighter Cat",
@@ -24502,14 +24510,6 @@
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Arcade_Bunny.png"
-  },
-  {
-    "id": "Arcade Bat",
-    "name": "Arcade Bat",
-    "displayName": "Arcade Bat",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Arcade_Bat.png"
   },
   {
     "id": "Arcade Cow",
@@ -24576,20 +24576,20 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Ornate_Cat.png"
   },
   {
-    "id": "Titanic Ultra Phoenix",
-    "name": "Titanic Ultra Phoenix",
-    "displayName": "Titanic Ultra Phoenix",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Ultra_Phoenix.png"
-  },
-  {
     "id": "Titanic Arcade Bunny",
     "name": "Titanic Arcade Bunny",
     "displayName": "Titanic Arcade Bunny",
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Arcade_Bunny.png"
+  },
+  {
+    "id": "Titanic Ultra Phoenix",
+    "name": "Titanic Ultra Phoenix",
+    "displayName": "Titanic Ultra Phoenix",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Ultra_Phoenix.png"
   },
   {
     "id": "Titanic Arcade Cat",
@@ -24616,20 +24616,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_Highlighter_Cat.png"
   },
   {
-    "id": "Huge Gamer Hamster",
-    "name": "Huge Gamer Hamster",
-    "displayName": "Huge Gamer Hamster",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Gamer_Hamster.png"
-  },
-  {
     "id": "Huge Gamer Panda",
     "name": "Huge Gamer Panda",
     "displayName": "Huge Gamer Panda",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Gamer_Panda.png"
+  },
+  {
+    "id": "Huge Gamer Hamster",
+    "name": "Huge Gamer Hamster",
+    "displayName": "Huge Gamer Hamster",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Gamer_Hamster.png"
   },
   {
     "id": "Huge Ornate Koi Fish",
@@ -24712,14 +24712,6 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Metal_Skull.png"
   },
   {
-    "id": "Titanic Techno Cat",
-    "name": "Titanic Techno Cat",
-    "displayName": "Titanic Techno Cat",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Techno_Cat.png"
-  },
-  {
     "id": "Titanic Highlighter Dragon",
     "name": "Titanic Highlighter Dragon",
     "displayName": "Titanic Highlighter Dragon",
@@ -24734,6 +24726,14 @@
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Anaglyph_Agony.png"
+  },
+  {
+    "id": "Titanic Techno Cat",
+    "name": "Titanic Techno Cat",
+    "displayName": "Titanic Techno Cat",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Techno_Cat.png"
   },
   {
     "id": "Huge Anaglyph Sloth",
@@ -24880,12 +24880,12 @@
     "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Meebo_in_a_Spaceship.png"
   },
   {
-    "id": "Gargantuan Moonrock Golem",
-    "name": "Gargantuan Moonrock Golem",
-    "displayName": "Gargantuan Moonrock Golem",
+    "id": "Gargantuan M-2 PROTOTYPE",
+    "name": "Gargantuan M-2 PROTOTYPE",
+    "displayName": "Gargantuan M-2 PROTOTYPE",
     "category": "gargantuan",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Moonrock_Golem.png"
+    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_M_2_PROTOTYPE.png"
   },
   {
     "id": "Gargantuan Forcefield Chimera",
@@ -24896,12 +24896,12 @@
     "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Forcefield_Chimera.png"
   },
   {
-    "id": "Gargantuan M-2 PROTOTYPE",
-    "name": "Gargantuan M-2 PROTOTYPE",
-    "displayName": "Gargantuan M-2 PROTOTYPE",
+    "id": "Gargantuan Moonrock Golem",
+    "name": "Gargantuan Moonrock Golem",
+    "displayName": "Gargantuan Moonrock Golem",
     "category": "gargantuan",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_M_2_PROTOTYPE.png"
+    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Moonrock_Golem.png"
   },
   {
     "id": "Huge Forcefield Jaguar",
@@ -24920,20 +24920,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_Bedrock_Bear.png"
   },
   {
-    "id": "Huge Cowboy Dog",
-    "name": "Huge Cowboy Dog",
-    "displayName": "Huge Cowboy Dog",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Cowboy_Dog.png"
-  },
-  {
     "id": "Huge Malachite Koi Fish",
     "name": "Huge Malachite Koi Fish",
     "displayName": "Huge Malachite Koi Fish",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Malachite_Koi_Fish.png"
+  },
+  {
+    "id": "Huge Cowboy Dog",
+    "name": "Huge Cowboy Dog",
+    "displayName": "Huge Cowboy Dog",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Cowboy_Dog.png"
   },
   {
     "id": "Huge Comet Carbuncle",
@@ -24952,20 +24952,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_Moon_Mining_Cat.png"
   },
   {
-    "id": "Huge Forcefield Gorilla",
-    "name": "Huge Forcefield Gorilla",
-    "displayName": "Huge Forcefield Gorilla",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Forcefield_Gorilla.png"
-  },
-  {
     "id": "Huge Stardust Vein Whale",
     "name": "Huge Stardust Vein Whale",
     "displayName": "Huge Stardust Vein Whale",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Stardust_Vein_Whale.png"
+  },
+  {
+    "id": "Huge Forcefield Gorilla",
+    "name": "Huge Forcefield Gorilla",
+    "displayName": "Huge Forcefield Gorilla",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Forcefield_Gorilla.png"
   },
   {
     "id": "Huge Stardust Vein Fox",
@@ -24992,6 +24992,14 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Stardust_Vein_Pony.png"
   },
   {
+    "id": "Titanic Agate Axolotl",
+    "name": "Titanic Agate Axolotl",
+    "displayName": "Titanic Agate Axolotl",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Agate_Axolotl.png"
+  },
+  {
     "id": "Titanic Moonstone Mouse",
     "name": "Titanic Moonstone Mouse",
     "displayName": "Titanic Moonstone Mouse",
@@ -25006,14 +25014,6 @@
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Moon_Buggy_Manatee.png"
-  },
-  {
-    "id": "Titanic Agate Axolotl",
-    "name": "Titanic Agate Axolotl",
-    "displayName": "Titanic Agate Axolotl",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Agate_Axolotl.png"
   },
   {
     "id": "Titanic Forcefield Giraffe",
@@ -25032,20 +25032,20 @@
     "localPath": "PetSimulator99/images/exotics/Stardust_Vein_Fox.png"
   },
   {
-    "id": "Moon Mining Cat",
-    "name": "Moon Mining Cat",
-    "displayName": "Moon Mining Cat",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Moon_Mining_Cat.png"
-  },
-  {
     "id": "Moonrock Golem",
     "name": "Moonrock Golem",
     "displayName": "Moonrock Golem",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Moonrock_Golem.png"
+  },
+  {
+    "id": "Moon Mining Cat",
+    "name": "Moon Mining Cat",
+    "displayName": "Moon Mining Cat",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Moon_Mining_Cat.png"
   },
   {
     "id": "Moon Mining Husky",
@@ -25056,14 +25056,6 @@
     "localPath": "PetSimulator99/images/exotics/Moon_Mining_Husky.png"
   },
   {
-    "id": "Forcefield Jaguar",
-    "name": "Forcefield Jaguar",
-    "displayName": "Forcefield Jaguar",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Forcefield_Jaguar.png"
-  },
-  {
     "id": "Forcefield Gorilla",
     "name": "Forcefield Gorilla",
     "displayName": "Forcefield Gorilla",
@@ -25072,20 +25064,20 @@
     "localPath": "PetSimulator99/images/exotics/Forcefield_Gorilla.png"
   },
   {
+    "id": "Forcefield Jaguar",
+    "name": "Forcefield Jaguar",
+    "displayName": "Forcefield Jaguar",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Forcefield_Jaguar.png"
+  },
+  {
     "id": "Agate Axolotl",
     "name": "Agate Axolotl",
     "displayName": "Agate Axolotl",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Agate_Axolotl.png"
-  },
-  {
-    "id": "Bedrock Bear",
-    "name": "Bedrock Bear",
-    "displayName": "Bedrock Bear",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Bedrock_Bear.png"
   },
   {
     "id": "Comet Carbuncle",
@@ -25104,12 +25096,12 @@
     "localPath": "PetSimulator99/images/exotics/Forcefield_Zebra.png"
   },
   {
-    "id": "Moon Buggy Manatee",
-    "name": "Moon Buggy Manatee",
-    "displayName": "Moon Buggy Manatee",
+    "id": "Malachite Koi Fish",
+    "name": "Malachite Koi Fish",
+    "displayName": "Malachite Koi Fish",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Moon_Buggy_Manatee.png"
+    "localPath": "PetSimulator99/images/exotics/Malachite_Koi_Fish.png"
   },
   {
     "id": "Moonstone Mouse",
@@ -25120,12 +25112,20 @@
     "localPath": "PetSimulator99/images/exotics/Moonstone_Mouse.png"
   },
   {
-    "id": "Malachite Koi Fish",
-    "name": "Malachite Koi Fish",
-    "displayName": "Malachite Koi Fish",
+    "id": "Bedrock Bear",
+    "name": "Bedrock Bear",
+    "displayName": "Bedrock Bear",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Malachite_Koi_Fish.png"
+    "localPath": "PetSimulator99/images/exotics/Bedrock_Bear.png"
+  },
+  {
+    "id": "Moon Buggy Manatee",
+    "name": "Moon Buggy Manatee",
+    "displayName": "Moon Buggy Manatee",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Moon_Buggy_Manatee.png"
   },
   {
     "id": "Stardust Vein Pony",
@@ -25264,6 +25264,14 @@
     "localPath": "PetSimulator99/images/exotics/Thermal_Jackal.png"
   },
   {
+    "id": "Bright Energy Cobra",
+    "name": "Bright Energy Cobra",
+    "displayName": "Bright Energy Cobra",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Bright_Energy_Cobra.png"
+  },
+  {
     "id": "Dark Energy Unicorn",
     "name": "Dark Energy Unicorn",
     "displayName": "Dark Energy Unicorn",
@@ -25288,12 +25296,12 @@
     "localPath": "PetSimulator99/images/exotics/Dark_Energy_Eagle.png"
   },
   {
-    "id": "Bright Energy Cobra",
-    "name": "Bright Energy Cobra",
-    "displayName": "Bright Energy Cobra",
-    "category": "exotics",
+    "id": "Gargantuan Mothman",
+    "name": "Gargantuan Mothman",
+    "displayName": "Gargantuan Mothman",
+    "category": "gargantuan",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Bright_Energy_Cobra.png"
+    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Mothman.png"
   },
   {
     "id": "Gargantuan Lost Hero Bulldog",
@@ -25304,12 +25312,12 @@
     "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Lost_Hero_Bulldog.png"
   },
   {
-    "id": "Gargantuan Mothman",
-    "name": "Gargantuan Mothman",
-    "displayName": "Gargantuan Mothman",
-    "category": "gargantuan",
+    "id": "Huge Lost Hero Cat",
+    "name": "Huge Lost Hero Cat",
+    "displayName": "Huge Lost Hero Cat",
+    "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Mothman.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Lost_Hero_Cat.png"
   },
   {
     "id": "Huge Lost Hero Rabbit",
@@ -25318,14 +25326,6 @@
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Lost_Hero_Rabbit.png"
-  },
-  {
-    "id": "Huge Lost Hero Cat",
-    "name": "Huge Lost Hero Cat",
-    "displayName": "Huge Lost Hero Cat",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Lost_Hero_Cat.png"
   },
   {
     "id": "Huge Stitched Bunny",
@@ -25376,20 +25376,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_Soul_Lantern_Deer.png"
   },
   {
+    "id": "Titanic Stitched Dragon",
+    "name": "Titanic Stitched Dragon",
+    "displayName": "Titanic Stitched Dragon",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Stitched_Dragon.png"
+  },
+  {
     "id": "Titanic Pumpkin Glow Cat",
     "name": "Titanic Pumpkin Glow Cat",
     "displayName": "Titanic Pumpkin Glow Cat",
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Pumpkin_Glow_Cat.png"
-  },
-  {
-    "id": "Titanic Lost Hero Butterfly",
-    "name": "Titanic Lost Hero Butterfly",
-    "displayName": "Titanic Lost Hero Butterfly",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Lost_Hero_Butterfly.png"
   },
   {
     "id": "Titanic Scaredy Cat",
@@ -25400,12 +25400,12 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Scaredy_Cat.png"
   },
   {
-    "id": "Titanic Stitched Dragon",
-    "name": "Titanic Stitched Dragon",
-    "displayName": "Titanic Stitched Dragon",
+    "id": "Titanic Lost Hero Butterfly",
+    "name": "Titanic Lost Hero Butterfly",
+    "displayName": "Titanic Lost Hero Butterfly",
     "category": "titanic",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Stitched_Dragon.png"
+    "localPath": "PetSimulator99/images/titanic/Titanic_Lost_Hero_Butterfly.png"
   },
   {
     "id": "Titanic Scaredy Ghost",
@@ -25424,20 +25424,12 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Soul_Lantern_Deer.png"
   },
   {
-    "id": "Haunted Penguin",
-    "name": "Haunted Penguin",
-    "displayName": "Haunted Penguin",
+    "id": "Hollow Bat",
+    "name": "Hollow Bat",
+    "displayName": "Hollow Bat",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Haunted_Penguin.png"
-  },
-  {
-    "id": "Mothman",
-    "name": "Mothman",
-    "displayName": "Mothman",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Mothman.png"
+    "localPath": "PetSimulator99/images/exotics/Hollow_Bat.png"
   },
   {
     "id": "Hollow Fox",
@@ -25448,12 +25440,12 @@
     "localPath": "PetSimulator99/images/exotics/Hollow_Fox.png"
   },
   {
-    "id": "Hollow Bat",
-    "name": "Hollow Bat",
-    "displayName": "Hollow Bat",
+    "id": "Mothman",
+    "name": "Mothman",
+    "displayName": "Mothman",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Hollow_Bat.png"
+    "localPath": "PetSimulator99/images/exotics/Mothman.png"
   },
   {
     "id": "Lost Hero Cat",
@@ -25480,44 +25472,12 @@
     "localPath": "PetSimulator99/images/exotics/Lost_Hero_Rabbit.png"
   },
   {
-    "id": "Scaredy Cat",
-    "name": "Scaredy Cat",
-    "displayName": "Scaredy Cat",
+    "id": "Haunted Penguin",
+    "name": "Haunted Penguin",
+    "displayName": "Haunted Penguin",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Scaredy_Cat.png"
-  },
-  {
-    "id": "Stitched Dragon",
-    "name": "Stitched Dragon",
-    "displayName": "Stitched Dragon",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Stitched_Dragon.png"
-  },
-  {
-    "id": "Stitched Bunny",
-    "name": "Stitched Bunny",
-    "displayName": "Stitched Bunny",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Stitched_Bunny.png"
-  },
-  {
-    "id": "Pumpkin Glow Cat",
-    "name": "Pumpkin Glow Cat",
-    "displayName": "Pumpkin Glow Cat",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Pumpkin_Glow_Cat.png"
-  },
-  {
-    "id": "Lost Hero Griffin",
-    "name": "Lost Hero Griffin",
-    "displayName": "Lost Hero Griffin",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Lost_Hero_Griffin.png"
+    "localPath": "PetSimulator99/images/exotics/Haunted_Penguin.png"
   },
   {
     "id": "Haunted Hamster",
@@ -25528,12 +25488,20 @@
     "localPath": "PetSimulator99/images/exotics/Haunted_Hamster.png"
   },
   {
-    "id": "Stitched Dog",
-    "name": "Stitched Dog",
-    "displayName": "Stitched Dog",
+    "id": "Lost Hero Griffin",
+    "name": "Lost Hero Griffin",
+    "displayName": "Lost Hero Griffin",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Stitched_Dog.png"
+    "localPath": "PetSimulator99/images/exotics/Lost_Hero_Griffin.png"
+  },
+  {
+    "id": "Scaredy Cat",
+    "name": "Scaredy Cat",
+    "displayName": "Scaredy Cat",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Scaredy_Cat.png"
   },
   {
     "id": "Stitched Cat",
@@ -25542,6 +25510,38 @@
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Stitched_Cat.png"
+  },
+  {
+    "id": "Stitched Bunny",
+    "name": "Stitched Bunny",
+    "displayName": "Stitched Bunny",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Stitched_Bunny.png"
+  },
+  {
+    "id": "Stitched Dragon",
+    "name": "Stitched Dragon",
+    "displayName": "Stitched Dragon",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Stitched_Dragon.png"
+  },
+  {
+    "id": "Stitched Dog",
+    "name": "Stitched Dog",
+    "displayName": "Stitched Dog",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Stitched_Dog.png"
+  },
+  {
+    "id": "Pumpkin Glow Cat",
+    "name": "Pumpkin Glow Cat",
+    "displayName": "Pumpkin Glow Cat",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Pumpkin_Glow_Cat.png"
   },
   {
     "id": "Huge Hippokin",
@@ -25592,14 +25592,6 @@
     "localPath": "PetSimulator99/images/huge/Huge_Stitched_Dog.png"
   },
   {
-    "id": "Titanic Snoligoster",
-    "name": "Titanic Snoligoster",
-    "displayName": "Titanic Snoligoster",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Snoligoster.png"
-  },
-  {
     "id": "Titanic Grinning Goat",
     "name": "Titanic Grinning Goat",
     "displayName": "Titanic Grinning Goat",
@@ -25614,6 +25606,14 @@
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Headless_Dominus.png"
+  },
+  {
+    "id": "Titanic Snoligoster",
+    "name": "Titanic Snoligoster",
+    "displayName": "Titanic Snoligoster",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Snoligoster.png"
   },
   {
     "id": "Titanic Count Wolf",
@@ -25656,20 +25656,20 @@
     "localPath": "PetSimulator99/images/exotics/Headless_Dominus.png"
   },
   {
-    "id": "Bigfoot",
-    "name": "Bigfoot",
-    "displayName": "Bigfoot",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Bigfoot.png"
-  },
-  {
     "id": "Grinning Goat",
     "name": "Grinning Goat",
     "displayName": "Grinning Goat",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Grinning_Goat.png"
+  },
+  {
+    "id": "Bigfoot",
+    "name": "Bigfoot",
+    "displayName": "Bigfoot",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Bigfoot.png"
   },
   {
     "id": "Snoligoster",
@@ -25688,20 +25688,20 @@
     "localPath": "PetSimulator99/images/exotics/Wendigo.png"
   },
   {
-    "id": "Gargantuan Domino Dominus",
-    "name": "Gargantuan Domino Dominus",
-    "displayName": "Gargantuan Domino Dominus",
-    "category": "gargantuan",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Domino_Dominus.png"
-  },
-  {
     "id": "Gargantuan Abominable Yeti",
     "name": "Gargantuan Abominable Yeti",
     "displayName": "Gargantuan Abominable Yeti",
     "category": "gargantuan",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Abominable_Yeti.png"
+  },
+  {
+    "id": "Gargantuan Domino Dominus",
+    "name": "Gargantuan Domino Dominus",
+    "displayName": "Gargantuan Domino Dominus",
+    "category": "gargantuan",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Domino_Dominus.png"
   },
   {
     "id": "Gargantuan Broomstick Cat",
@@ -25736,28 +25736,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Marmot.png"
   },
   {
-    "id": "Huge Climber Goat",
-    "name": "Huge Climber Goat",
-    "displayName": "Huge Climber Goat",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Climber_Goat.png"
-  },
-  {
     "id": "Huge Hiker Red Panda",
     "name": "Huge Hiker Red Panda",
     "displayName": "Huge Hiker Red Panda",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Hiker_Red_Panda.png"
-  },
-  {
-    "id": "Huge Betta Fish",
-    "name": "Huge Betta Fish",
-    "displayName": "Huge Betta Fish",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Betta_Fish.png"
   },
   {
     "id": "Huge Expedition Wolf",
@@ -25776,44 +25760,28 @@
     "localPath": "PetSimulator99/images/huge/Huge_Equinox_Fox.png"
   },
   {
+    "id": "Huge Climber Goat",
+    "name": "Huge Climber Goat",
+    "displayName": "Huge Climber Goat",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Climber_Goat.png"
+  },
+  {
+    "id": "Huge Betta Fish",
+    "name": "Huge Betta Fish",
+    "displayName": "Huge Betta Fish",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Betta_Fish.png"
+  },
+  {
     "id": "Huge Fennec Fox",
     "name": "Huge Fennec Fox",
     "displayName": "Huge Fennec Fox",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Fennec_Fox.png"
-  },
-  {
-    "id": "Titanic Equinox Deer",
-    "name": "Titanic Equinox Deer",
-    "displayName": "Titanic Equinox Deer",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Equinox_Deer.png"
-  },
-  {
-    "id": "Titanic Bingus Cat",
-    "name": "Titanic Bingus Cat",
-    "displayName": "Titanic Bingus Cat",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Bingus_Cat.png"
-  },
-  {
-    "id": "Titanic Amber Markhor",
-    "name": "Titanic Amber Markhor",
-    "displayName": "Titanic Amber Markhor",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Amber_Markhor.png"
-  },
-  {
-    "id": "Titanic Expedition Dog",
-    "name": "Titanic Expedition Dog",
-    "displayName": "Titanic Expedition Dog",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Expedition_Dog.png"
   },
   {
     "id": "Titanic Expedition Leopard",
@@ -25824,20 +25792,36 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Expedition_Leopard.png"
   },
   {
-    "id": "Amber Markhor",
-    "name": "Amber Markhor",
-    "displayName": "Amber Markhor",
-    "category": "exotics",
+    "id": "Titanic Amber Markhor",
+    "name": "Titanic Amber Markhor",
+    "displayName": "Titanic Amber Markhor",
+    "category": "titanic",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Amber_Markhor.png"
+    "localPath": "PetSimulator99/images/titanic/Titanic_Amber_Markhor.png"
   },
   {
-    "id": "Fennec Fox",
-    "name": "Fennec Fox",
-    "displayName": "Fennec Fox",
-    "category": "exotics",
+    "id": "Titanic Equinox Deer",
+    "name": "Titanic Equinox Deer",
+    "displayName": "Titanic Equinox Deer",
+    "category": "titanic",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Fennec_Fox.png"
+    "localPath": "PetSimulator99/images/titanic/Titanic_Equinox_Deer.png"
+  },
+  {
+    "id": "Titanic Expedition Dog",
+    "name": "Titanic Expedition Dog",
+    "displayName": "Titanic Expedition Dog",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Expedition_Dog.png"
+  },
+  {
+    "id": "Titanic Bingus Cat",
+    "name": "Titanic Bingus Cat",
+    "displayName": "Titanic Bingus Cat",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Bingus_Cat.png"
   },
   {
     "id": "Expedition Leopard",
@@ -25848,12 +25832,20 @@
     "localPath": "PetSimulator99/images/exotics/Expedition_Leopard.png"
   },
   {
-    "id": "Equinox Deer",
-    "name": "Equinox Deer",
-    "displayName": "Equinox Deer",
+    "id": "Fennec Fox",
+    "name": "Fennec Fox",
+    "displayName": "Fennec Fox",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Equinox_Deer.png"
+    "localPath": "PetSimulator99/images/exotics/Fennec_Fox.png"
+  },
+  {
+    "id": "Amber Markhor",
+    "name": "Amber Markhor",
+    "displayName": "Amber Markhor",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Amber_Markhor.png"
   },
   {
     "id": "Equinox Fox",
@@ -25864,60 +25856,12 @@
     "localPath": "PetSimulator99/images/exotics/Equinox_Fox.png"
   },
   {
-    "id": "Climber Bear",
-    "name": "Climber Bear",
-    "displayName": "Climber Bear",
+    "id": "Equinox Deer",
+    "name": "Equinox Deer",
+    "displayName": "Equinox Deer",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Climber_Bear.png"
-  },
-  {
-    "id": "Expedition Wolf",
-    "name": "Expedition Wolf",
-    "displayName": "Expedition Wolf",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Expedition_Wolf.png"
-  },
-  {
-    "id": "Betta Fish",
-    "name": "Betta Fish",
-    "displayName": "Betta Fish",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Betta_Fish.png"
-  },
-  {
-    "id": "Abominable Yeti",
-    "name": "Abominable Yeti",
-    "displayName": "Abominable Yeti",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Abominable_Yeti.png"
-  },
-  {
-    "id": "Hiker Raccoon",
-    "name": "Hiker Raccoon",
-    "displayName": "Hiker Raccoon",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Hiker_Raccoon.png"
-  },
-  {
-    "id": "Expedition Dog",
-    "name": "Expedition Dog",
-    "displayName": "Expedition Dog",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Expedition_Dog.png"
-  },
-  {
-    "id": "Climber Goat",
-    "name": "Climber Goat",
-    "displayName": "Climber Goat",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Climber_Goat.png"
+    "localPath": "PetSimulator99/images/exotics/Equinox_Deer.png"
   },
   {
     "id": "Frogfish",
@@ -25936,12 +25880,68 @@
     "localPath": "PetSimulator99/images/exotics/Hiker_Red_Panda.png"
   },
   {
+    "id": "Climber Bear",
+    "name": "Climber Bear",
+    "displayName": "Climber Bear",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Climber_Bear.png"
+  },
+  {
+    "id": "Climber Goat",
+    "name": "Climber Goat",
+    "displayName": "Climber Goat",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Climber_Goat.png"
+  },
+  {
     "id": "Marmot",
     "name": "Marmot",
     "displayName": "Marmot",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Marmot.png"
+  },
+  {
+    "id": "Hiker Raccoon",
+    "name": "Hiker Raccoon",
+    "displayName": "Hiker Raccoon",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Hiker_Raccoon.png"
+  },
+  {
+    "id": "Expedition Wolf",
+    "name": "Expedition Wolf",
+    "displayName": "Expedition Wolf",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Expedition_Wolf.png"
+  },
+  {
+    "id": "Abominable Yeti",
+    "name": "Abominable Yeti",
+    "displayName": "Abominable Yeti",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Abominable_Yeti.png"
+  },
+  {
+    "id": "Expedition Dog",
+    "name": "Expedition Dog",
+    "displayName": "Expedition Dog",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Expedition_Dog.png"
+  },
+  {
+    "id": "Betta Fish",
+    "name": "Betta Fish",
+    "displayName": "Betta Fish",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Betta_Fish.png"
   },
   {
     "id": "Gargantuan Angelus",
@@ -25952,14 +25952,6 @@
     "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Angelus.png"
   },
   {
-    "id": "Huge Reaper",
-    "name": "Huge Reaper",
-    "displayName": "Huge Reaper",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Reaper.png"
-  },
-  {
     "id": "Huge Empyrean Fox",
     "name": "Huge Empyrean Fox",
     "displayName": "Huge Empyrean Fox",
@@ -25968,12 +25960,28 @@
     "localPath": "PetSimulator99/images/huge/Huge_Empyrean_Fox.png"
   },
   {
-    "id": "Huge Dalmatian",
-    "name": "Huge Dalmatian",
-    "displayName": "Huge Dalmatian",
+    "id": "Huge Ranger Bear",
+    "name": "Huge Ranger Bear",
+    "displayName": "Huge Ranger Bear",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Dalmatian.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Ranger_Bear.png"
+  },
+  {
+    "id": "Titanic Glitched Phoenix",
+    "name": "Titanic Glitched Phoenix",
+    "displayName": "Titanic Glitched Phoenix",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Glitched_Phoenix.png"
+  },
+  {
+    "id": "Huge Agony",
+    "name": "Huge Agony",
+    "displayName": "Huge Agony",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Agony.png"
   },
   {
     "id": "Huge Tiger",
@@ -25984,12 +25992,52 @@
     "localPath": "PetSimulator99/images/huge/Huge_Tiger.png"
   },
   {
-    "id": "Huge Agony",
-    "name": "Huge Agony",
-    "displayName": "Huge Agony",
+    "id": "Titanic Crackling Agony",
+    "name": "Titanic Crackling Agony",
+    "displayName": "Titanic Crackling Agony",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Crackling_Agony.png"
+  },
+  {
+    "id": "Huge Summit Moose",
+    "name": "Huge Summit Moose",
+    "displayName": "Huge Summit Moose",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Agony.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Summit_Moose.png"
+  },
+  {
+    "id": "Titanic Empyrean Dragon",
+    "name": "Titanic Empyrean Dragon",
+    "displayName": "Titanic Empyrean Dragon",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Empyrean_Dragon.png"
+  },
+  {
+    "id": "Huge Reaper",
+    "name": "Huge Reaper",
+    "displayName": "Huge Reaper",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Reaper.png"
+  },
+  {
+    "id": "Huge Dalmatian",
+    "name": "Huge Dalmatian",
+    "displayName": "Huge Dalmatian",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Dalmatian.png"
+  },
+  {
+    "id": "Huge Froggy",
+    "name": "Huge Froggy",
+    "displayName": "Huge Froggy",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Froggy.png"
   },
   {
     "id": "Huge Pog Immortuus",
@@ -26016,68 +26064,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Expedition_Penguin.png"
   },
   {
-    "id": "Huge Summit Moose",
-    "name": "Huge Summit Moose",
-    "displayName": "Huge Summit Moose",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Summit_Moose.png"
-  },
-  {
-    "id": "Huge Ranger Bear",
-    "name": "Huge Ranger Bear",
-    "displayName": "Huge Ranger Bear",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Ranger_Bear.png"
-  },
-  {
-    "id": "Huge Froggy",
-    "name": "Huge Froggy",
-    "displayName": "Huge Froggy",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Froggy.png"
-  },
-  {
-    "id": "Titanic Glitched Phoenix",
-    "name": "Titanic Glitched Phoenix",
-    "displayName": "Titanic Glitched Phoenix",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Glitched_Phoenix.png"
-  },
-  {
-    "id": "Titanic Empyrean Dragon",
-    "name": "Titanic Empyrean Dragon",
-    "displayName": "Titanic Empyrean Dragon",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Empyrean_Dragon.png"
-  },
-  {
-    "id": "Titanic Crackling Agony",
-    "name": "Titanic Crackling Agony",
-    "displayName": "Titanic Crackling Agony",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Crackling_Agony.png"
-  },
-  {
     "id": "Expedition Penguin",
     "name": "Expedition Penguin",
     "displayName": "Expedition Penguin",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Expedition_Penguin.png"
-  },
-  {
-    "id": "Ranger Bear",
-    "name": "Ranger Bear",
-    "displayName": "Ranger Bear",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Ranger_Bear.png"
   },
   {
     "id": "Ranger Skunk",
@@ -26104,6 +26096,14 @@
     "localPath": "PetSimulator99/images/exotics/Summit_Moose.png"
   },
   {
+    "id": "Ranger Bear",
+    "name": "Ranger Bear",
+    "displayName": "Ranger Bear",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Ranger_Bear.png"
+  },
+  {
     "id": "Gargantuan Butler Penguin",
     "name": "Gargantuan Butler Penguin",
     "displayName": "Gargantuan Butler Penguin",
@@ -26128,12 +26128,12 @@
     "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Porcelain_Doll_Cat.png"
   },
   {
-    "id": "Gargantuan Chrome Unicorn",
-    "name": "Gargantuan Chrome Unicorn",
-    "displayName": "Gargantuan Chrome Unicorn",
-    "category": "gargantuan",
+    "id": "Huge Guard Rhino",
+    "name": "Huge Guard Rhino",
+    "displayName": "Huge Guard Rhino",
+    "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Chrome_Unicorn.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Guard_Rhino.png"
   },
   {
     "id": "Huge Guard Elephant",
@@ -26144,20 +26144,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_Guard_Elephant.png"
   },
   {
+    "id": "Gargantuan Chrome Unicorn",
+    "name": "Gargantuan Chrome Unicorn",
+    "displayName": "Gargantuan Chrome Unicorn",
+    "category": "gargantuan",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Chrome_Unicorn.png"
+  },
+  {
     "id": "Huge Trick Or Treat Piggy",
     "name": "Huge Trick Or Treat Piggy",
     "displayName": "Huge Trick Or Treat Piggy",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Trick_Or_Treat_Piggy.png"
-  },
-  {
-    "id": "Huge Bedsheet Giraffe",
-    "name": "Huge Bedsheet Giraffe",
-    "displayName": "Huge Bedsheet Giraffe",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Bedsheet_Giraffe.png"
   },
   {
     "id": "Huge Neon Skeleton Dino",
@@ -26168,12 +26168,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Neon_Skeleton_Dino.png"
   },
   {
-    "id": "Huge Guard Rhino",
-    "name": "Huge Guard Rhino",
-    "displayName": "Huge Guard Rhino",
+    "id": "Huge Bedsheet Giraffe",
+    "name": "Huge Bedsheet Giraffe",
+    "displayName": "Huge Bedsheet Giraffe",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Guard_Rhino.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Bedsheet_Giraffe.png"
   },
   {
     "id": "Huge Frankenpet Monkey",
@@ -26200,12 +26200,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Butler_Penguin.png"
   },
   {
-    "id": "Huge Guard Bat",
-    "name": "Huge Guard Bat",
-    "displayName": "Huge Guard Bat",
+    "id": "Huge Chrome Monkey",
+    "name": "Huge Chrome Monkey",
+    "displayName": "Huge Chrome Monkey",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Guard_Bat.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Chrome_Monkey.png"
   },
   {
     "id": "Huge Chrome Axolotl",
@@ -26216,20 +26216,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_Chrome_Axolotl.png"
   },
   {
-    "id": "Huge Chrome Monkey",
-    "name": "Huge Chrome Monkey",
-    "displayName": "Huge Chrome Monkey",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Chrome_Monkey.png"
-  },
-  {
     "id": "Huge Witch Cat",
     "name": "Huge Witch Cat",
     "displayName": "Huge Witch Cat",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Witch_Cat.png"
+  },
+  {
+    "id": "Huge Guard Bat",
+    "name": "Huge Guard Bat",
+    "displayName": "Huge Guard Bat",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Guard_Bat.png"
   },
   {
     "id": "Titanic Neon Skeleton Cat",
@@ -26240,20 +26240,20 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Neon_Skeleton_Cat.png"
   },
   {
-    "id": "Titanic Trick Or Treat Hippo",
-    "name": "Titanic Trick Or Treat Hippo",
-    "displayName": "Titanic Trick Or Treat Hippo",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Trick_Or_Treat_Hippo.png"
-  },
-  {
     "id": "Titanic Ender Goat",
     "name": "Titanic Ender Goat",
     "displayName": "Titanic Ender Goat",
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Ender_Goat.png"
+  },
+  {
+    "id": "Titanic Trick Or Treat Hippo",
+    "name": "Titanic Trick Or Treat Hippo",
+    "displayName": "Titanic Trick Or Treat Hippo",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Trick_Or_Treat_Hippo.png"
   },
   {
     "id": "Titanic Bedsheet Giraffe",
@@ -26312,6 +26312,14 @@
     "localPath": "PetSimulator99/images/exotics/Guard_Elephant.png"
   },
   {
+    "id": "Frankenpet Monkey",
+    "name": "Frankenpet Monkey",
+    "displayName": "Frankenpet Monkey",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Frankenpet_Monkey.png"
+  },
+  {
     "id": "Bedsheet Giraffe",
     "name": "Bedsheet Giraffe",
     "displayName": "Bedsheet Giraffe",
@@ -26320,12 +26328,12 @@
     "localPath": "PetSimulator99/images/exotics/Bedsheet_Giraffe.png"
   },
   {
-    "id": "Frankenpet Monkey",
-    "name": "Frankenpet Monkey",
-    "displayName": "Frankenpet Monkey",
+    "id": "Trick Or Treat Hippo",
+    "name": "Trick Or Treat Hippo",
+    "displayName": "Trick Or Treat Hippo",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Frankenpet_Monkey.png"
+    "localPath": "PetSimulator99/images/exotics/Trick_Or_Treat_Hippo.png"
   },
   {
     "id": "Guard Rhino",
@@ -26344,12 +26352,12 @@
     "localPath": "PetSimulator99/images/exotics/Guard_Shark.png"
   },
   {
-    "id": "Trick Or Treat Hippo",
-    "name": "Trick Or Treat Hippo",
-    "displayName": "Trick Or Treat Hippo",
+    "id": "Trick Or Treat Piggy",
+    "name": "Trick Or Treat Piggy",
+    "displayName": "Trick Or Treat Piggy",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Trick_Or_Treat_Hippo.png"
+    "localPath": "PetSimulator99/images/exotics/Trick_Or_Treat_Piggy.png"
   },
   {
     "id": "Butler Penguin",
@@ -26360,12 +26368,12 @@
     "localPath": "PetSimulator99/images/exotics/Butler_Penguin.png"
   },
   {
-    "id": "Trick Or Treat Piggy",
-    "name": "Trick Or Treat Piggy",
-    "displayName": "Trick Or Treat Piggy",
+    "id": "Porcelain Doll Cat",
+    "name": "Porcelain Doll Cat",
+    "displayName": "Porcelain Doll Cat",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Trick_Or_Treat_Piggy.png"
+    "localPath": "PetSimulator99/images/exotics/Porcelain_Doll_Cat.png"
   },
   {
     "id": "Neon Skeleton Cat",
@@ -26374,14 +26382,6 @@
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Neon_Skeleton_Cat.png"
-  },
-  {
-    "id": "Porcelain Doll Cat",
-    "name": "Porcelain Doll Cat",
-    "displayName": "Porcelain Doll Cat",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Porcelain_Doll_Cat.png"
   },
   {
     "id": "Neon Skeleton Dino",
@@ -26400,68 +26400,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Thorn_Dragon.png"
   },
   {
-    "id": "Huge Spider Onesie Cat",
-    "name": "Huge Spider Onesie Cat",
-    "displayName": "Huge Spider Onesie Cat",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Spider_Onesie_Cat.png"
-  },
-  {
-    "id": "Thorn Dragon",
-    "name": "Thorn Dragon",
-    "displayName": "Thorn Dragon",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Thorn_Dragon.png"
-  },
-  {
     "id": "Huge Witch Fox",
     "name": "Huge Witch Fox",
     "displayName": "Huge Witch Fox",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Witch_Fox.png"
-  },
-  {
-    "id": "Masquerade Agony",
-    "name": "Masquerade Agony",
-    "displayName": "Masquerade Agony",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Masquerade_Agony.png"
-  },
-  {
-    "id": "Jester Lion",
-    "name": "Jester Lion",
-    "displayName": "Jester Lion",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Jester_Lion.png"
-  },
-  {
-    "id": "Witch Fox",
-    "name": "Witch Fox",
-    "displayName": "Witch Fox",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Witch_Fox.png"
-  },
-  {
-    "id": "Huge Bat Hoodie Panda",
-    "name": "Huge Bat Hoodie Panda",
-    "displayName": "Huge Bat Hoodie Panda",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Bat_Hoodie_Panda.png"
-  },
-  {
-    "id": "Titanic Masquerade Agony",
-    "name": "Titanic Masquerade Agony",
-    "displayName": "Titanic Masquerade Agony",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Masquerade_Agony.png"
   },
   {
     "id": "Huge Bat Hoodie Bunny",
@@ -26472,12 +26416,36 @@
     "localPath": "PetSimulator99/images/huge/Huge_Bat_Hoodie_Bunny.png"
   },
   {
+    "id": "Huge Bat Hoodie Panda",
+    "name": "Huge Bat Hoodie Panda",
+    "displayName": "Huge Bat Hoodie Panda",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Bat_Hoodie_Panda.png"
+  },
+  {
     "id": "Huge Jester Lion",
     "name": "Huge Jester Lion",
     "displayName": "Huge Jester Lion",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Jester_Lion.png"
+  },
+  {
+    "id": "Huge Spider Onesie Cat",
+    "name": "Huge Spider Onesie Cat",
+    "displayName": "Huge Spider Onesie Cat",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Spider_Onesie_Cat.png"
+  },
+  {
+    "id": "Titanic Masquerade Agony",
+    "name": "Titanic Masquerade Agony",
+    "displayName": "Titanic Masquerade Agony",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Masquerade_Agony.png"
   },
   {
     "id": "Titanic Phantom Tiger",
@@ -26488,12 +26456,52 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Phantom_Tiger.png"
   },
   {
+    "id": "Masquerade Agony",
+    "name": "Masquerade Agony",
+    "displayName": "Masquerade Agony",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Masquerade_Agony.png"
+  },
+  {
+    "id": "Thorn Dragon",
+    "name": "Thorn Dragon",
+    "displayName": "Thorn Dragon",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Thorn_Dragon.png"
+  },
+  {
+    "id": "Witch Fox",
+    "name": "Witch Fox",
+    "displayName": "Witch Fox",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Witch_Fox.png"
+  },
+  {
+    "id": "Jester Lion",
+    "name": "Jester Lion",
+    "displayName": "Jester Lion",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Jester_Lion.png"
+  },
+  {
     "id": "Phantom Tiger",
     "name": "Phantom Tiger",
     "displayName": "Phantom Tiger",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Phantom_Tiger.png"
+  },
+  {
+    "id": "Bat Hoodie Bunny",
+    "name": "Bat Hoodie Bunny",
+    "displayName": "Bat Hoodie Bunny",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Bat_Hoodie_Bunny.png"
   },
   {
     "id": "Spider Onesie Cat",
@@ -26512,12 +26520,12 @@
     "localPath": "PetSimulator99/images/exotics/Bat_Hoodie_Panda.png"
   },
   {
-    "id": "Bat Hoodie Bunny",
-    "name": "Bat Hoodie Bunny",
-    "displayName": "Bat Hoodie Bunny",
-    "category": "exotics",
+    "id": "Gargantuan Pumpkin Dragon",
+    "name": "Gargantuan Pumpkin Dragon",
+    "displayName": "Gargantuan Pumpkin Dragon",
+    "category": "gargantuan",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Bat_Hoodie_Bunny.png"
+    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Pumpkin_Dragon.png"
   },
   {
     "id": "Gargantuan Mythical Pixiu",
@@ -26526,14 +26534,6 @@
     "category": "gargantuan",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Mythical_Pixiu.png"
-  },
-  {
-    "id": "Gargantuan Pumpkin Dragon",
-    "name": "Gargantuan Pumpkin Dragon",
-    "displayName": "Gargantuan Pumpkin Dragon",
-    "category": "gargantuan",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Pumpkin_Dragon.png"
   },
   {
     "id": "Huge Gourd Toad",
@@ -26576,22 +26576,6 @@
     "localPath": "PetSimulator99/images/huge/Huge_Gourd_Piggy.png"
   },
   {
-    "id": "Huge Mythical Manticore",
-    "name": "Huge Mythical Manticore",
-    "displayName": "Huge Mythical Manticore",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Mythical_Manticore.png"
-  },
-  {
-    "id": "Huge Mythical Behemoth",
-    "name": "Huge Mythical Behemoth",
-    "displayName": "Huge Mythical Behemoth",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Mythical_Behemoth.png"
-  },
-  {
     "id": "Huge Toasty Capybara",
     "name": "Huge Toasty Capybara",
     "displayName": "Huge Toasty Capybara",
@@ -26608,12 +26592,44 @@
     "localPath": "PetSimulator99/images/huge/Huge_Nine_Eyed_Lion.png"
   },
   {
+    "id": "Huge Mythical Manticore",
+    "name": "Huge Mythical Manticore",
+    "displayName": "Huge Mythical Manticore",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Mythical_Manticore.png"
+  },
+  {
+    "id": "Huge Mythical Behemoth",
+    "name": "Huge Mythical Behemoth",
+    "displayName": "Huge Mythical Behemoth",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Mythical_Behemoth.png"
+  },
+  {
     "id": "Titanic Orchard Pony",
     "name": "Titanic Orchard Pony",
     "displayName": "Titanic Orchard Pony",
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Orchard_Pony.png"
+  },
+  {
+    "id": "Titanic Orchard Moose",
+    "name": "Titanic Orchard Moose",
+    "displayName": "Titanic Orchard Moose",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Orchard_Moose.png"
+  },
+  {
+    "id": "Titanic Gourd Koala",
+    "name": "Titanic Gourd Koala",
+    "displayName": "Titanic Gourd Koala",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Gourd_Koala.png"
   },
   {
     "id": "Titanic Maple Kitsune",
@@ -26640,20 +26656,12 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Mythical_Leviathan.png"
   },
   {
-    "id": "Titanic Orchard Moose",
-    "name": "Titanic Orchard Moose",
-    "displayName": "Titanic Orchard Moose",
-    "category": "titanic",
+    "id": "Orchard Hedgehog",
+    "name": "Orchard Hedgehog",
+    "displayName": "Orchard Hedgehog",
+    "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Orchard_Moose.png"
-  },
-  {
-    "id": "Titanic Gourd Koala",
-    "name": "Titanic Gourd Koala",
-    "displayName": "Titanic Gourd Koala",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Gourd_Koala.png"
+    "localPath": "PetSimulator99/images/exotics/Orchard_Hedgehog.png"
   },
   {
     "id": "Gourd Koala",
@@ -26664,12 +26672,12 @@
     "localPath": "PetSimulator99/images/exotics/Gourd_Koala.png"
   },
   {
-    "id": "Pumpkin Dragon",
-    "name": "Pumpkin Dragon",
-    "displayName": "Pumpkin Dragon",
+    "id": "Gourd Piggy",
+    "name": "Gourd Piggy",
+    "displayName": "Gourd Piggy",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Pumpkin_Dragon.png"
+    "localPath": "PetSimulator99/images/exotics/Gourd_Piggy.png"
   },
   {
     "id": "Gourd Toad",
@@ -26680,28 +26688,20 @@
     "localPath": "PetSimulator99/images/exotics/Gourd_Toad.png"
   },
   {
-    "id": "Gourd Piggy",
-    "name": "Gourd Piggy",
-    "displayName": "Gourd Piggy",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Gourd_Piggy.png"
-  },
-  {
-    "id": "Orchard Hedgehog",
-    "name": "Orchard Hedgehog",
-    "displayName": "Orchard Hedgehog",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Orchard_Hedgehog.png"
-  },
-  {
     "id": "Toasty Capybara",
     "name": "Toasty Capybara",
     "displayName": "Toasty Capybara",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Toasty_Capybara.png"
+  },
+  {
+    "id": "Pumpkin Dragon",
+    "name": "Pumpkin Dragon",
+    "displayName": "Pumpkin Dragon",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Pumpkin_Dragon.png"
   },
   {
     "id": "Toasty Monkey",
@@ -26736,20 +26736,20 @@
     "localPath": "PetSimulator99/images/exotics/Maple_Lion.png"
   },
   {
-    "id": "Orchard Pony",
-    "name": "Orchard Pony",
-    "displayName": "Orchard Pony",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Orchard_Pony.png"
-  },
-  {
     "id": "Orchard Moose",
     "name": "Orchard Moose",
     "displayName": "Orchard Moose",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Orchard_Moose.png"
+  },
+  {
+    "id": "Orchard Pony",
+    "name": "Orchard Pony",
+    "displayName": "Orchard Pony",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Orchard_Pony.png"
   },
   {
     "id": "Mythical Basilisk",
@@ -26760,14 +26760,6 @@
     "localPath": "PetSimulator99/images/exotics/Mythical_Basilisk.png"
   },
   {
-    "id": "Mythical Manticore",
-    "name": "Mythical Manticore",
-    "displayName": "Mythical Manticore",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Mythical_Manticore.png"
-  },
-  {
     "id": "Mythical Behemoth",
     "name": "Mythical Behemoth",
     "displayName": "Mythical Behemoth",
@@ -26776,12 +26768,12 @@
     "localPath": "PetSimulator99/images/exotics/Mythical_Behemoth.png"
   },
   {
-    "id": "Huge Gobble Husky",
-    "name": "Huge Gobble Husky",
-    "displayName": "Huge Gobble Husky",
-    "category": "huge",
+    "id": "Mythical Manticore",
+    "name": "Mythical Manticore",
+    "displayName": "Mythical Manticore",
+    "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Gobble_Husky.png"
+    "localPath": "PetSimulator99/images/exotics/Mythical_Manticore.png"
   },
   {
     "id": "Huge Cocoa Husky",
@@ -26790,6 +26782,14 @@
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Cocoa_Husky.png"
+  },
+  {
+    "id": "Huge Cocoa Panda",
+    "name": "Huge Cocoa Panda",
+    "displayName": "Huge Cocoa Panda",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Cocoa_Panda.png"
   },
   {
     "id": "Huge Gobble Axolotl",
@@ -26816,12 +26816,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Pumpkin_Pie_Lynx.png"
   },
   {
-    "id": "Huge Cocoa Panda",
-    "name": "Huge Cocoa Panda",
-    "displayName": "Huge Cocoa Panda",
+    "id": "Huge Gobble Husky",
+    "name": "Huge Gobble Husky",
+    "displayName": "Huge Gobble Husky",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Cocoa_Panda.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Gobble_Husky.png"
   },
   {
     "id": "Huge Toasty Monkey",
@@ -26856,22 +26856,6 @@
     "localPath": "PetSimulator99/images/exotics/Cocoa_Panda.png"
   },
   {
-    "id": "Cocoa Husky",
-    "name": "Cocoa Husky",
-    "displayName": "Cocoa Husky",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Cocoa_Husky.png"
-  },
-  {
-    "id": "Maple Turkey",
-    "name": "Maple Turkey",
-    "displayName": "Maple Turkey",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Maple_Turkey.png"
-  },
-  {
     "id": "Gobble Axolotl",
     "name": "Gobble Axolotl",
     "displayName": "Gobble Axolotl",
@@ -26886,6 +26870,22 @@
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Caramel_Apple_Bunny.png"
+  },
+  {
+    "id": "Maple Turkey",
+    "name": "Maple Turkey",
+    "displayName": "Maple Turkey",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Maple_Turkey.png"
+  },
+  {
+    "id": "Cocoa Husky",
+    "name": "Cocoa Husky",
+    "displayName": "Cocoa Husky",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Cocoa_Husky.png"
   },
   {
     "id": "Gobble Husky",
@@ -26912,20 +26912,28 @@
     "localPath": "PetSimulator99/images/exotics/Pumpkin_Pie_Lynx.png"
   },
   {
-    "id": "Gargantuan Watercolor Butterfly",
-    "name": "Gargantuan Watercolor Butterfly",
-    "displayName": "Gargantuan Watercolor Butterfly",
-    "category": "gargantuan",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Watercolor_Butterfly.png"
-  },
-  {
     "id": "Gargantuan Crystal Dumpling Monkey",
     "name": "Gargantuan Crystal Dumpling Monkey",
     "displayName": "Gargantuan Crystal Dumpling Monkey",
     "category": "gargantuan",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Crystal_Dumpling_Monkey.png"
+  },
+  {
+    "id": "Titanic Gel Ladybug",
+    "name": "Titanic Gel Ladybug",
+    "displayName": "Titanic Gel Ladybug",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Gel_Ladybug.png"
+  },
+  {
+    "id": "Huge Dumpling Elephant",
+    "name": "Huge Dumpling Elephant",
+    "displayName": "Huge Dumpling Elephant",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Dumpling_Elephant.png"
   },
   {
     "id": "Gargantuan Dumpling Dragon",
@@ -26936,12 +26944,20 @@
     "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Dumpling_Dragon.png"
   },
   {
-    "id": "Titanic Watercolor Koi",
-    "name": "Titanic Watercolor Koi",
-    "displayName": "Titanic Watercolor Koi",
-    "category": "titanic",
+    "id": "Huge Gel Chameleon",
+    "name": "Huge Gel Chameleon",
+    "displayName": "Huge Gel Chameleon",
+    "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Watercolor_Koi.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Gel_Chameleon.png"
+  },
+  {
+    "id": "Gargantuan Watercolor Butterfly",
+    "name": "Gargantuan Watercolor Butterfly",
+    "displayName": "Gargantuan Watercolor Butterfly",
+    "category": "gargantuan",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Watercolor_Butterfly.png"
   },
   {
     "id": "Titanic Bead Jelly Agony",
@@ -26960,12 +26976,12 @@
     "localPath": "PetSimulator99/images/titanic/Titanic_Bead_Jelly_Shark.png"
   },
   {
-    "id": "Titanic Gel Ladybug",
-    "name": "Titanic Gel Ladybug",
-    "displayName": "Titanic Gel Ladybug",
-    "category": "titanic",
+    "id": "Huge Watercolor Shadow Griffin",
+    "name": "Huge Watercolor Shadow Griffin",
+    "displayName": "Huge Watercolor Shadow Griffin",
+    "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Gel_Ladybug.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Watercolor_Shadow_Griffin.png"
   },
   {
     "id": "Titanic Zeus Bull",
@@ -26984,28 +27000,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Watercolor_Kraken.png"
   },
   {
-    "id": "Huge Watercolor Shadow Griffin",
-    "name": "Huge Watercolor Shadow Griffin",
-    "displayName": "Huge Watercolor Shadow Griffin",
-    "category": "huge",
+    "id": "Titanic Watercolor Koi",
+    "name": "Titanic Watercolor Koi",
+    "displayName": "Titanic Watercolor Koi",
+    "category": "titanic",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Watercolor_Shadow_Griffin.png"
-  },
-  {
-    "id": "Huge Dumpling Elephant",
-    "name": "Huge Dumpling Elephant",
-    "displayName": "Huge Dumpling Elephant",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Dumpling_Elephant.png"
-  },
-  {
-    "id": "Huge Gel Chameleon",
-    "name": "Huge Gel Chameleon",
-    "displayName": "Huge Gel Chameleon",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Gel_Chameleon.png"
+    "localPath": "PetSimulator99/images/titanic/Titanic_Watercolor_Koi.png"
   },
   {
     "id": "Huge Gel Bunny",
@@ -27016,12 +27016,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Gel_Bunny.png"
   },
   {
-    "id": "Huge Dumpling Bear",
-    "name": "Huge Dumpling Bear",
-    "displayName": "Huge Dumpling Bear",
+    "id": "Huge Wax Narwhal",
+    "name": "Huge Wax Narwhal",
+    "displayName": "Huge Wax Narwhal",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Dumpling_Bear.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Wax_Narwhal.png"
   },
   {
     "id": "Huge Zeus Bull",
@@ -27032,12 +27032,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Zeus_Bull.png"
   },
   {
-    "id": "Huge Wax Narwhal",
-    "name": "Huge Wax Narwhal",
-    "displayName": "Huge Wax Narwhal",
+    "id": "Huge Dumpling Bear",
+    "name": "Huge Dumpling Bear",
+    "displayName": "Huge Dumpling Bear",
     "category": "huge",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Wax_Narwhal.png"
+    "localPath": "PetSimulator99/images/huge/Huge_Dumpling_Bear.png"
   },
   {
     "id": "Huge North Pole Bunny",
@@ -27048,12 +27048,20 @@
     "localPath": "PetSimulator99/images/huge/Huge_North_Pole_Bunny.png"
   },
   {
-    "id": "Dumpling Bear",
-    "name": "Dumpling Bear",
-    "displayName": "Dumpling Bear",
+    "id": "Crystal Dumpling Monkey",
+    "name": "Crystal Dumpling Monkey",
+    "displayName": "Crystal Dumpling Monkey",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Dumpling_Bear.png"
+    "localPath": "PetSimulator99/images/exotics/Crystal_Dumpling_Monkey.png"
+  },
+  {
+    "id": "Gel Bunny",
+    "name": "Gel Bunny",
+    "displayName": "Gel Bunny",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Gel_Bunny.png"
   },
   {
     "id": "Butter Dooooog",
@@ -27072,20 +27080,12 @@
     "localPath": "PetSimulator99/images/exotics/Dumpling_Elephant.png"
   },
   {
-    "id": "Crystal Dumpling Monkey",
-    "name": "Crystal Dumpling Monkey",
-    "displayName": "Crystal Dumpling Monkey",
+    "id": "Dumpling Bear",
+    "name": "Dumpling Bear",
+    "displayName": "Dumpling Bear",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Crystal_Dumpling_Monkey.png"
-  },
-  {
-    "id": "Gel Bunny",
-    "name": "Gel Bunny",
-    "displayName": "Gel Bunny",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Gel_Bunny.png"
+    "localPath": "PetSimulator99/images/exotics/Dumpling_Bear.png"
   },
   {
     "id": "Gel Chameleon",
@@ -27112,28 +27112,20 @@
     "localPath": "PetSimulator99/images/exotics/Gel_Ladybug.png"
   },
   {
-    "id": "Watercolor Unicorn",
-    "name": "Watercolor Unicorn",
-    "displayName": "Watercolor Unicorn",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Watercolor_Unicorn.png"
-  },
-  {
-    "id": "Watercolor Kraken",
-    "name": "Watercolor Kraken",
-    "displayName": "Watercolor Kraken",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Watercolor_Kraken.png"
-  },
-  {
     "id": "Watercolor Shadow Griffin",
     "name": "Watercolor Shadow Griffin",
     "displayName": "Watercolor Shadow Griffin",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Watercolor_Shadow_Griffin.png"
+  },
+  {
+    "id": "Watercolor Unicorn",
+    "name": "Watercolor Unicorn",
+    "displayName": "Watercolor Unicorn",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Watercolor_Unicorn.png"
   },
   {
     "id": "Bead Jelly Agony",
@@ -27144,12 +27136,12 @@
     "localPath": "PetSimulator99/images/exotics/Bead_Jelly_Agony.png"
   },
   {
-    "id": "Wax Narwhal",
-    "name": "Wax Narwhal",
-    "displayName": "Wax Narwhal",
+    "id": "Watercolor Kraken",
+    "name": "Watercolor Kraken",
+    "displayName": "Watercolor Kraken",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Wax_Narwhal.png"
+    "localPath": "PetSimulator99/images/exotics/Watercolor_Kraken.png"
   },
   {
     "id": "Wax Platypus",
@@ -27168,6 +27160,22 @@
     "localPath": "PetSimulator99/images/exotics/Bead_Jelly_Shark.png"
   },
   {
+    "id": "Wax Narwhal",
+    "name": "Wax Narwhal",
+    "displayName": "Wax Narwhal",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Wax_Narwhal.png"
+  },
+  {
+    "id": "Huge Glitched Dominus",
+    "name": "Huge Glitched Dominus",
+    "displayName": "Huge Glitched Dominus",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Glitched_Dominus.png"
+  },
+  {
     "id": "Gargantuan Party Agony",
     "name": "Gargantuan Party Agony",
     "displayName": "Gargantuan Party Agony",
@@ -27184,36 +27192,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Haxolotl.png"
   },
   {
-    "id": "Huge Glitched Dominus",
-    "name": "Huge Glitched Dominus",
-    "displayName": "Huge Glitched Dominus",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Glitched_Dominus.png"
-  },
-  {
-    "id": "Huge Blue Fluffy",
-    "name": "Huge Blue Fluffy",
-    "displayName": "Huge Blue Fluffy",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Blue_Fluffy.png"
-  },
-  {
     "id": "Huge Glitched Immortuus",
     "name": "Huge Glitched Immortuus",
     "displayName": "Huge Glitched Immortuus",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Glitched_Immortuus.png"
-  },
-  {
-    "id": "Huge Party Cow",
-    "name": "Huge Party Cow",
-    "displayName": "Huge Party Cow",
-    "category": "huge",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Party_Cow.png"
   },
   {
     "id": "Huge Puffy Hippo",
@@ -27224,12 +27208,36 @@
     "localPath": "PetSimulator99/images/huge/Huge_Puffy_Hippo.png"
   },
   {
+    "id": "Huge Blue Fluffy",
+    "name": "Huge Blue Fluffy",
+    "displayName": "Huge Blue Fluffy",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Blue_Fluffy.png"
+  },
+  {
+    "id": "Huge Party Cow",
+    "name": "Huge Party Cow",
+    "displayName": "Huge Party Cow",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Party_Cow.png"
+  },
+  {
     "id": "Huge Puffy Piggy",
     "name": "Huge Puffy Piggy",
     "displayName": "Huge Puffy Piggy",
     "category": "huge",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/huge/Huge_Puffy_Piggy.png"
+  },
+  {
+    "id": "Huge Dumpling Axolotl",
+    "name": "Huge Dumpling Axolotl",
+    "displayName": "Huge Dumpling Axolotl",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Dumpling_Axolotl.png"
   },
   {
     "id": "Huge Dumpling Fox",
@@ -27240,12 +27248,12 @@
     "localPath": "PetSimulator99/images/huge/Huge_Dumpling_Fox.png"
   },
   {
-    "id": "Huge Dumpling Axolotl",
-    "name": "Huge Dumpling Axolotl",
-    "displayName": "Huge Dumpling Axolotl",
-    "category": "huge",
+    "id": "Titanic Smoosher Puppy",
+    "name": "Titanic Smoosher Puppy",
+    "displayName": "Titanic Smoosher Puppy",
+    "category": "titanic",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/huge/Huge_Dumpling_Axolotl.png"
+    "localPath": "PetSimulator99/images/titanic/Titanic_Smoosher_Puppy.png"
   },
   {
     "id": "Titanic 404 Demon",
@@ -27262,14 +27270,6 @@
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Party_Crocodile.png"
-  },
-  {
-    "id": "Titanic Smoosher Puppy",
-    "name": "Titanic Smoosher Puppy",
-    "displayName": "Titanic Smoosher Puppy",
-    "category": "titanic",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/titanic/Titanic_Smoosher_Puppy.png"
   },
   {
     "id": "Titanic Swirl Frog",
@@ -27312,20 +27312,12 @@
     "localPath": "PetSimulator99/images/exotics/Swirl_Frog.png"
   },
   {
-    "id": "Puffy Hippo",
-    "name": "Puffy Hippo",
-    "displayName": "Puffy Hippo",
+    "id": "Smoosher Puppy",
+    "name": "Smoosher Puppy",
+    "displayName": "Smoosher Puppy",
     "category": "exotics",
     "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Puffy_Hippo.png"
-  },
-  {
-    "id": "Dumpling Owl",
-    "name": "Dumpling Owl",
-    "displayName": "Dumpling Owl",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Dumpling_Owl.png"
+    "localPath": "PetSimulator99/images/exotics/Smoosher_Puppy.png"
   },
   {
     "id": "Puffy Piggy",
@@ -27336,19 +27328,27 @@
     "localPath": "PetSimulator99/images/exotics/Puffy_Piggy.png"
   },
   {
-    "id": "Smoosher Puppy",
-    "name": "Smoosher Puppy",
-    "displayName": "Smoosher Puppy",
-    "category": "exotics",
-    "rarity": "Unknown",
-    "localPath": "PetSimulator99/images/exotics/Smoosher_Puppy.png"
-  },
-  {
     "id": "Swirl Red Panda",
     "name": "Swirl Red Panda",
     "displayName": "Swirl Red Panda",
     "category": "exotics",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/exotics/Swirl_Red_Panda.png"
+  },
+  {
+    "id": "Dumpling Owl",
+    "name": "Dumpling Owl",
+    "displayName": "Dumpling Owl",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Dumpling_Owl.png"
+  },
+  {
+    "id": "Puffy Hippo",
+    "name": "Puffy Hippo",
+    "displayName": "Puffy Hippo",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Puffy_Hippo.png"
   }
 ]
