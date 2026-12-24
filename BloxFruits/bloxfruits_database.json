@@ -1,5 +1,131 @@
 [
   {
+    "id": "bluesteel_rocket",
+    "name": "Bluesteel-rocket",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/bluesteel_rocket.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "daydream_portal",
+    "name": "Daydream-portal",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/daydream_portal.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "gas",
+    "name": "Gas",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/gas.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "moonstone_ice",
+    "name": "Moonstone-ice",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/moonstone_ice.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "ravenous_hydra_venom",
+    "name": "Ravenous-hydra-venom",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/ravenous_hydra_venom.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "snow_leopard_tiger",
+    "name": "Snow-leopard-tiger",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/snow_leopard_tiger.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "sundown_dark",
+    "name": "Sundown-dark",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/sundown_dark.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
     "id": "dragon_west",
     "name": "Dragon-west",
     "category": "Fruits",
@@ -72,10 +198,10 @@
     }
   },
   {
-    "id": "venom",
-    "name": "Venom",
+    "id": "venom_2026",
+    "name": "Venom-2026",
     "category": "Fruits",
-    "localPath": "BloxFruits/images/venom.webp",
+    "localPath": "BloxFruits/images/venom_2026.webp",
     "variants": {
       "regular": {
         "value": "N/A",
@@ -130,24 +256,6 @@
     "name": "Yeti",
     "category": "Fruits",
     "localPath": "BloxFruits/images/yeti.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
-    "id": "gas",
-    "name": "Gas",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/gas.webp",
     "variants": {
       "regular": {
         "value": "N/A",
@@ -1008,24 +1116,6 @@
     }
   },
   {
-    "id": "permanent_dragon_token",
-    "name": "Permanent-dragon-token",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/permanent_dragon_token.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
     "id": "galaxy_kitsune",
     "name": "Galaxy-kitsune",
     "category": "Fruits",
@@ -1044,10 +1134,28 @@
     }
   },
   {
-    "id": "ember_dragon",
-    "name": "Ember-dragon",
+    "id": "permanent_dragon_token",
+    "name": "Permanent-dragon-token",
     "category": "Fruits",
-    "localPath": "BloxFruits/images/ember_dragon.webp",
+    "localPath": "BloxFruits/images/permanent_dragon_token.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "crimson_kitsune",
+    "name": "Crimson-kitsune",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/crimson_kitsune.webp",
     "variants": {
       "regular": {
         "value": "N/A",
@@ -1080,10 +1188,10 @@
     }
   },
   {
-    "id": "crimson_kitsune",
-    "name": "Crimson-kitsune",
+    "id": "ember_dragon",
+    "name": "Ember-dragon",
     "category": "Fruits",
-    "localPath": "BloxFruits/images/crimson_kitsune.webp",
+    "localPath": "BloxFruits/images/ember_dragon.webp",
     "variants": {
       "regular": {
         "value": "N/A",
@@ -1152,10 +1260,10 @@
     }
   },
   {
-    "id": "super_spirit_pain",
-    "name": "Super-spirit-pain",
+    "id": "arc_steel_magnet",
+    "name": "Arc-steel-magnet",
     "category": "Fruits",
-    "localPath": "BloxFruits/images/super_spirit_pain.webp",
+    "localPath": "BloxFruits/images/arc_steel_magnet.webp",
     "variants": {
       "regular": {
         "value": "N/A",
@@ -1170,10 +1278,10 @@
     }
   },
   {
-    "id": "arc_steel_magnet",
-    "name": "Arc-steel-magnet",
+    "id": "super_spirit_pain",
+    "name": "Super-spirit-pain",
     "category": "Fruits",
-    "localPath": "BloxFruits/images/arc_steel_magnet.webp",
+    "localPath": "BloxFruits/images/super_spirit_pain.webp",
     "variants": {
       "regular": {
         "value": "N/A",
@@ -1260,6 +1368,24 @@
     }
   },
   {
+    "id": "werewolf",
+    "name": "Werewolf",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/werewolf.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
     "id": "fiend_yeti",
     "name": "Fiend-yeti",
     "category": "Fruits",
@@ -1282,24 +1408,6 @@
     "name": "Celestial-pain",
     "category": "Fruits",
     "localPath": "BloxFruits/images/celestial_pain.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
-    "id": "werewolf",
-    "name": "Werewolf",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/werewolf.webp",
     "variants": {
       "regular": {
         "value": "N/A",
@@ -1350,96 +1458,6 @@
     }
   },
   {
-    "id": "nuclear_bomb",
-    "name": "Nuclear-bomb",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/nuclear_bomb.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
-    "id": "thermite_bomb",
-    "name": "Thermite-bomb",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/thermite_bomb.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
-    "id": "frustration_pain",
-    "name": "Frustration-pain",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/frustration_pain.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
-    "id": "matrix_eagle",
-    "name": "Matrix-eagle",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/matrix_eagle.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
-    "id": "starlight_gravity",
-    "name": "Starlight-gravity",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/starlight_gravity.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
     "id": "green_lightning",
     "name": "Green-lightning",
     "category": "Fruits",
@@ -1458,28 +1476,10 @@
     }
   },
   {
-    "id": "rose_quartz_diamond",
-    "name": "Rose-quartz-diamond",
+    "id": "nuclear_bomb",
+    "name": "Nuclear-bomb",
     "category": "Fruits",
-    "localPath": "BloxFruits/images/rose_quartz_diamond.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
-    "id": "hellfire",
-    "name": "Hellfire",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/hellfire.webp",
+    "localPath": "BloxFruits/images/nuclear_bomb.webp",
     "variants": {
       "regular": {
         "value": "N/A",
@@ -1512,10 +1512,10 @@
     }
   },
   {
-    "id": "torment_pain",
-    "name": "Torment-pain",
+    "id": "starlight_gravity",
+    "name": "Starlight-gravity",
     "category": "Fruits",
-    "localPath": "BloxFruits/images/torment_pain.webp",
+    "localPath": "BloxFruits/images/starlight_gravity.webp",
     "variants": {
       "regular": {
         "value": "N/A",
@@ -1530,10 +1530,10 @@
     }
   },
   {
-    "id": "emerald_diamond",
-    "name": "Emerald-diamond",
+    "id": "thermite_bomb",
+    "name": "Thermite-bomb",
     "category": "Fruits",
-    "localPath": "BloxFruits/images/emerald_diamond.webp",
+    "localPath": "BloxFruits/images/thermite_bomb.webp",
     "variants": {
       "regular": {
         "value": "N/A",
@@ -1548,10 +1548,10 @@
     }
   },
   {
-    "id": "topaz_diamond",
-    "name": "Topaz-diamond",
+    "id": "matrix_eagle",
+    "name": "Matrix-eagle",
     "category": "Fruits",
-    "localPath": "BloxFruits/images/topaz_diamond.webp",
+    "localPath": "BloxFruits/images/matrix_eagle.webp",
     "variants": {
       "regular": {
         "value": "N/A",
@@ -1566,28 +1566,10 @@
     }
   },
   {
-    "id": "ruby_diamond",
-    "name": "Ruby-diamond",
+    "id": "frustration_pain",
+    "name": "Frustration-pain",
     "category": "Fruits",
-    "localPath": "BloxFruits/images/ruby_diamond.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
-    "id": "glacier_eagle",
-    "name": "Glacier-eagle",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/glacier_eagle.webp",
+    "localPath": "BloxFruits/images/frustration_pain.webp",
     "variants": {
       "regular": {
         "value": "N/A",
@@ -1620,10 +1602,118 @@
     }
   },
   {
+    "id": "emerald_diamond",
+    "name": "Emerald-diamond",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/emerald_diamond.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "glacier_eagle",
+    "name": "Glacier-eagle",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/glacier_eagle.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "hellfire",
+    "name": "Hellfire",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/hellfire.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "lime_blade",
+    "name": "Lime-blade",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/lime_blade.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
     "id": "requiem_eagle",
     "name": "Requiem-eagle",
     "category": "Fruits",
     "localPath": "BloxFruits/images/requiem_eagle.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "rose_quartz_diamond",
+    "name": "Rose-quartz-diamond",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/rose_quartz_diamond.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "ruby_diamond",
+    "name": "Ruby-diamond",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/ruby_diamond.webp",
     "variants": {
       "regular": {
         "value": "N/A",
@@ -1656,10 +1746,28 @@
     }
   },
   {
-    "id": "lime_blade",
-    "name": "Lime-blade",
+    "id": "topaz_diamond",
+    "name": "Topaz-diamond",
     "category": "Fruits",
-    "localPath": "BloxFruits/images/lime_blade.webp",
+    "localPath": "BloxFruits/images/topaz_diamond.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "torment_pain",
+    "name": "Torment-pain",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/torment_pain.webp",
     "variants": {
       "regular": {
         "value": "N/A",
