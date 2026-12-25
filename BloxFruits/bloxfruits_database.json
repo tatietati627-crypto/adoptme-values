@@ -1,5 +1,23 @@
 [
   {
+    "id": "frostbound_north_dragon",
+    "name": "Frostbound-north-dragon",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/frostbound_north_dragon.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
     "id": "ravenous_hydra_venom",
     "name": "Ravenous-hydra-venom",
     "category": "Fruits",
