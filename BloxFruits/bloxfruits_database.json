@@ -1,77 +1,5 @@
 [
   {
-    "id": "bluesteel_rocket",
-    "name": "Bluesteel-rocket",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/bluesteel_rocket.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
-    "id": "daydream_portal",
-    "name": "Daydream-portal",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/daydream_portal.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
-    "id": "gas",
-    "name": "Gas",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/gas.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
-    "id": "moonstone_ice",
-    "name": "Moonstone-ice",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/moonstone_ice.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
     "id": "ravenous_hydra_venom",
     "name": "Ravenous-hydra-venom",
     "category": "Fruits",
@@ -108,10 +36,82 @@
     }
   },
   {
+    "id": "daydream_portal",
+    "name": "Daydream-portal",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/daydream_portal.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
     "id": "sundown_dark",
     "name": "Sundown-dark",
     "category": "Fruits",
     "localPath": "BloxFruits/images/sundown_dark.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "moonstone_ice",
+    "name": "Moonstone-ice",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/moonstone_ice.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "gas",
+    "name": "Gas",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/gas.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
+    "id": "bluesteel_rocket",
+    "name": "Bluesteel-rocket",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/bluesteel_rocket.webp",
     "variants": {
       "regular": {
         "value": "N/A",
